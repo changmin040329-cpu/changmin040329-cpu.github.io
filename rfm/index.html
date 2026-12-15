@@ -7816,7 +7816,7 @@ a.anchor-link {
 <li><a href="#ch5">RFM과 기준일: 과거만 보고 미래를 맞힌다</a></li>
 <li><a href="#ch6">방법 ①: 규칙 기반 RFM 세그먼트와 가설 H1·H2</a></li>
 <li><a href="#ch7">방법 ②: 머신러닝</a></li>
-<li><a href="#ch8">방법 ③: BG/NBD 확률 모델 (도전)</a></li>
+<li><a href="#ch8">방법 ③: BG/NBD 확률 모델</a></li>
 <li><a href="#ch9">최종 시험(S3)과 가설 H3</a></li>
 <li><a href="#ch10">세 방법 비교(H4)와 예산 시뮬레이션</a></li>
 <li><a href="#ch11">인사이트, 한계, 후속 과제</a></li>
@@ -7833,7 +7833,9 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="ch1"></a></p>
-<h2 id="1.-%EB%8F%84%EC%9E%85:-%EA%B1%B0%EB%9E%98%EC%B2%98-%EC%97%B4-%EA%B3%B3-%EC%A4%91-%ED%95%9C-%EA%B3%B3%EB%A7%8C-%EA%B3%A0%EB%A5%BC-%EC%88%98-%EC%9E%88%EB%8B%A4%EB%A9%B4-(%EB%8B%B4%EB%8B%B9:-C)">1. 도입: 거래처 열 곳 중 한 곳만 고를 수 있다면 (담당: C)<a class="anchor-link" href="#1.-%EB%8F%84%EC%9E%85:-%EA%B1%B0%EB%9E%98%EC%B2%98-%EC%97%B4-%EA%B3%B3-%EC%A4%91-%ED%95%9C-%EA%B3%B3%EB%A7%8C-%EA%B3%A0%EB%A5%BC-%EC%88%98-%EC%9E%88%EB%8B%A4%EB%A9%B4-(%EB%8B%B4%EB%8B%B9:-C)">¶</a></h2><p>다음 주에 영업팀이 연락할 수 있는 거래처는 전체의 10%뿐이다. 두 거래처 중 한 곳을 골라야 한다고 생각해 보자. 한 곳은 어제 처음으로 소량을 주문했다. 다른 한 곳은 지난 1년 동안 매달 대량으로 주문했지만 마지막 주문은 한 달 전이었다. 마지막 주문일만 보고 목록을 만들면 첫 번째 거래처가 앞선다. 주문 횟수와 금액까지 고려하면 두 번째 거래처가 앞설 수도 있다. 두 방식으로 전체 거래처의 순위를 매긴다면 어느 쪽 목록에 다시 주문할 거래처가 더 많이 포함될까?</p>
+<h2 id="1.-%EB%8F%84%EC%9E%85:-%EA%B1%B0%EB%9E%98%EC%B2%98-%EC%97%B4-%EA%B3%B3-%EC%A4%91-%ED%95%9C-%EA%B3%B3%EB%A7%8C-%EA%B3%A0%EB%A5%BC-%EC%88%98-%EC%9E%88%EB%8B%A4%EB%A9%B4">1. 도입: 거래처 열 곳 중 한 곳만 고를 수 있다면<a class="anchor-link" href="#1.-%EB%8F%84%EC%9E%85:-%EA%B1%B0%EB%9E%98%EC%B2%98-%EC%97%B4-%EA%B3%B3-%EC%A4%91-%ED%95%9C-%EA%B3%B3%EB%A7%8C-%EA%B3%A0%EB%A5%BC-%EC%88%98-%EC%9E%88%EB%8B%A4%EB%A9%B4">¶</a></h2><p>다음 주에 영업팀이 연락할 수 있는 거래처는 전체의 10%뿐이다. 두 거래처 중 한 곳을 골라야 한다고 생각해 보자. 한 곳은 어제 처음으로 소량을 주문했다. 다른 한 곳은 지난 1년 동안 매달 대량으로 주문했지만 마지막 주문은 한 달 전이었다. 마지막 주문일만 보고 목록을 만들면 첫 번째 거래처가 앞선다. 주문 횟수와 금액까지 고려하면 두 번째 거래처가 앞설 수도 있다. 두 방식으로 전체 거래처의 순위를 매긴다면 어느 쪽 목록에 다시 주문할 거래처가 더 많이 포함될까?</p>
+<p><strong>왜 이 질문이 중요할까?</strong> 어떤 기업도 모든 고객에게 같은 시간과 비용을 쓸 수는 없다. 그래서 ‘누구에게 먼저 다가갈까’는 소매, 구독 서비스, 기업 간 거래 어디에서나 반복되는 문제다. RFM은 마케팅에서 오래 써 온 간단한 방법이지만(<a href="https://www.brucehardie.com/papers/rfm_clv_2005-02-16.pdf">Fader, Hardie &amp; Lee, 2005</a>), 쓰기 쉽다는 것과 미래를 잘 맞힌다는 것은 다른 이야기다.</p>
+<p>데이터 과학의 관점에서도 살펴볼 가치가 있다. 사람이 만든 규칙, 머신러닝, 확률 모델을 공정하게 비교하려면 데이터 정제, 시간 순서를 지킨 평가, 가설 검정이 모두 필요하다. 복잡한 모델이 단순한 규칙보다 실제로 얼마나 나은지 확인하는 일은 다른 예측 문제에서도 가장 먼저 해야 할 점검이다.</p>
 <p>이 질문에 답하기 위해 영국 온라인 소매업체의 거래 기록인 Online Retail II를 살펴본다. 이 업체에는 상품을 대량으로 구매하는 도매 거래처가 많다. 각 거래처의 주문 이력을 세 가지 숫자로 요약해 보자. <strong>최근성</strong>(R)은 마지막 주문 이후 지난 일수, <strong>빈도</strong>(F)는 지금까지 주문한 횟수, <strong>금액</strong>(M)은 지금까지 지출한 총액이다. 주문서 한 장에 여러 상품이 있어도 주문은 한 건으로 센다. 기준일 전에 한 번이라도 주문한 거래처가 기준일부터 90일 안에 다시 주문했는지 확인한다. <a href="https://doi.org/10.24432/C5CG6D">UCI 데이터 설명과 출처</a></p>
 <p>같은 거래처에 세 가지 방법으로 순위를 매긴다. 첫째, R·F·M을 각각 점수로 바꿔 합산한다. 둘째, 머신러닝으로 과거의 주문 특성과 재주문 가능성 사이의 관계를 학습한다. 셋째, 주문 간격과 반복 주문 횟수를 바탕으로 앞으로 몇 건을 주문할지 추정한다. 세 방법 모두 마지막 주문일만으로 매긴 순위와 비교한다.</p>
 <p>실제 영업에서는 연락할 곳을 고르는 시점까지의 정보만 쓸 수 있다. 예를 들어 9월 15일에 들어온 주문은 9월 1일에 순위를 매길 때는 알 수 없고, 나중에 그 순위를 평가할 때 쓸 수 있다. 이 원칙에 따라 3월 기준일 이전의 주문 이력과 이후의 실제 재주문 여부로 모델을 학습한다. 6월 자료로 모델을 고른 뒤 9월 자료로 최종 성능을 확인한다.</p>
@@ -7862,7 +7864,7 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="ch2"></a></p>
-<h2 id="2.-%ED%95%84%EC%9A%94%ED%95%9C-%EB%8F%84%EA%B5%AC%EC%99%80-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95-(%EB%8B%B4%EB%8B%B9:-A)">2. 필요한 도구와 실행 방법 (담당: A)<a class="anchor-link" href="#2.-%ED%95%84%EC%9A%94%ED%95%9C-%EB%8F%84%EA%B5%AC%EC%99%80-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95-(%EB%8B%B4%EB%8B%B9:-A)">¶</a></h2><p>이 노트북은 위에서 아래로 <strong>한 번에 실행</strong>할 수 있다. 무작위로 값을 뽑는 단계에서는 시드를 <code>42</code>(<code>ru.SEED</code>)로 고정했다. 세 사람이 같은 방식으로 정제, 기준일 분할, 평가를 진행할 수 있도록 공통 함수를 <code>rfm_utils.py</code>에 모으고 <code>pytest</code>로 검증한다. 라이브러리 버전은 <code>requirements.txt</code>에 명시했다. 아래 표에서 노트북을 실행한 환경의 버전을 확인할 수 있다.</p>
+<h2 id="2.-%ED%95%84%EC%9A%94%ED%95%9C-%EB%8F%84%EA%B5%AC%EC%99%80-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95">2. 필요한 도구와 실행 방법<a class="anchor-link" href="#2.-%ED%95%84%EC%9A%94%ED%95%9C-%EB%8F%84%EA%B5%AC%EC%99%80-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95">¶</a></h2><p>이 노트북은 위에서 아래로 <strong>한 번에 실행</strong>할 수 있다. 무작위로 값을 뽑는 단계에서는 시드를 <code>42</code>(<code>ru.SEED</code>)로 고정했다. 세 사람이 같은 방식으로 정제, 기준일 분할, 평가를 진행할 수 있도록 공통 함수를 <a href="https://github.com/changmin040329-cpu/rfm-repurchase-tutorial/blob/main/rfm_utils.py"><code>rfm_utils.py</code></a>에 모으고 <code>pytest</code>로 검증한다. 라이브러리 버전은 <code>requirements.txt</code>에 명시했다. 아래 표에서 노트북을 실행한 환경의 버전을 확인할 수 있다.</p>
 <p><em>입문:</em> <a href="https://docs.python.org/3/library/venv.html">Python 가상환경(venv)</a> · <em>심화:</em> <a href="https://nbconvert.readthedocs.io/">nbconvert로 노트북을 HTML로 바꾸기</a></p>
 <p><strong>실행 방법</strong> (Python 3.10~3.12 권장)</p>
 <div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/changmin040329-cpu/rfm-repurchase-tutorial.git
@@ -8003,7 +8005,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="ch3"></a></p>
-<h2 id="3.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%99%80-%EC%A0%95%EC%A0%9C-(%EB%8B%B4%EB%8B%B9:-A)">3. 데이터와 정제 (담당: A)<a class="anchor-link" href="#3.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%99%80-%EC%A0%95%EC%A0%9C-(%EB%8B%B4%EB%8B%B9:-A)">¶</a></h2><h3 id="3.1-%EC%96%B4%EB%96%A4-%EA%B8%B0%EB%A1%9D%EC%9D%84-%EC%99%9C-%EC%A0%9C%EC%99%B8%ED%95%A0%EA%B9%8C?">3.1 어떤 기록을 왜 제외할까?<a class="anchor-link" href="#3.1-%EC%96%B4%EB%96%A4-%EA%B8%B0%EB%A1%9D%EC%9D%84-%EC%99%9C-%EC%A0%9C%EC%99%B8%ED%95%A0%EA%B9%8C?">¶</a></h3><p>원본 데이터는 1,067,371행으로, 주문서의 상품 한 줄이 한 행에 해당한다. 거래처의 재주문 여부를 파악하려면 실제 구매로 보기 어렵거나 구매자를 확인할 수 없는 기록을 먼저 구분해야 한다. 어떤 기록을 제외하느냐에 따라 분석 결과가 달라질 수 있어, 아래 표에 단계별로 제외한 행의 수와 이유를 정리했다. 세 사람 모두 <code>rfm_utils.clean_transactions</code>에 정의한 규칙을 사용한다.</p>
+<h2 id="3.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%99%80-%EC%A0%95%EC%A0%9C">3. 데이터와 정제<a class="anchor-link" href="#3.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%99%80-%EC%A0%95%EC%A0%9C">¶</a></h2><h3 id="3.1-%EC%96%B4%EB%96%A4-%EA%B8%B0%EB%A1%9D%EC%9D%84-%EC%99%9C-%EC%A0%9C%EC%99%B8%ED%95%A0%EA%B9%8C?">3.1 어떤 기록을 왜 제외할까?<a class="anchor-link" href="#3.1-%EC%96%B4%EB%96%A4-%EA%B8%B0%EB%A1%9D%EC%9D%84-%EC%99%9C-%EC%A0%9C%EC%99%B8%ED%95%A0%EA%B9%8C?">¶</a></h3><p>원본 데이터는 1,067,371행으로, 주문서의 상품 한 줄이 한 행에 해당한다. 거래처의 재주문 여부를 파악하려면 실제 구매로 보기 어렵거나 구매자를 확인할 수 없는 기록을 먼저 구분해야 한다. 어떤 기록을 제외하느냐에 따라 분석 결과가 달라질 수 있어, 아래 표에 단계별로 제외한 행의 수와 이유를 정리했다. 세 사람 모두 <code>rfm_utils.clean_transactions</code>에 정의한 규칙을 사용한다.</p>
 <p><em>입문:</em> <a href="https://archive.ics.uci.edu/dataset/502/online+retail+ii">UCI Online Retail II 데이터 설명</a> · <em>심화:</em> <a href="https://www.jstatsoft.org/article/view/v059i10">Tidy Data (Wickham, 2014)</a></p>
 </div>
 </div>
@@ -8049,7 +8051,8 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-InputPrompt jp-InputArea-prompt">In [3]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">why</span> <span class="o">=</span> <span class="p">{</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 정제 단계별로 제외한 행 수와 이유를 한 표로 정리한다</span>
+<span class="n">why</span> <span class="o">=</span> <span class="p">{</span>
     <span class="s2">"removed: cancellations (invoice starts with C)"</span><span class="p">:</span> <span class="s2">"취소·반품 주문서. 구매가 아니므로 뺀다"</span><span class="p">,</span>
     <span class="s2">"removed: missing customer id"</span><span class="p">:</span> <span class="s2">"누가 샀는지 모르면 거래처 단위 R·F·M을 만들 수 없다"</span><span class="p">,</span>
     <span class="s2">"removed: quantity &lt;= 0 or price &lt;= 0"</span><span class="p">:</span> <span class="s2">"재고 조정·무상 출고 같은 비구매 기록"</span><span class="p">,</span>
@@ -8154,6 +8157,144 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 </div>
 </div>
 </div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=92cbbdb8">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h4 id="%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%9D%BD%EA%B3%A0-%EC%A0%95%EC%A0%9C%ED%95%98%EB%8A%94-%EC%BD%94%EB%93%9C">데이터를 읽고 정제하는 코드<a class="anchor-link" href="#%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%9D%BD%EA%B3%A0-%EC%A0%95%EC%A0%9C%ED%95%98%EB%8A%94-%EC%BD%94%EB%93%9C">¶</a></h4><p>위에서 호출한 함수의 실제 코드다. 원본을 읽는 <code>load_raw</code>, 행을 걸러내는 <code>clean_transactions</code>, 상품 줄을 주문서 단위로 묶는 <code>invoice_table</code> 순서로 실행된다. 비상품 항목의 코드 목록은 아래에 함께 출력한다. 전체 파일은 <a href="https://github.com/changmin040329-cpu/rfm-repurchase-tutorial/blob/main/rfm_utils.py"><code>rfm_utils.py</code></a>에서 볼 수 있다.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8e5b493d">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 팀 공통 모듈의 소스를 그대로 화면에 표시한다 (뒤의 장에서도 다시 쓴다)</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">inspect</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">Markdown</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">show_source</span><span class="p">(</span><span class="o">*</span><span class="n">functions</span><span class="p">):</span>
+    <span class="n">code</span> <span class="o">=</span> <span class="s2">"</span><span class="se">\n\n</span><span class="s2">"</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">inspect</span><span class="o">.</span><span class="n">getsource</span><span class="p">(</span><span class="n">f</span><span class="p">)</span> <span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="n">functions</span><span class="p">)</span>
+    <span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="sa">f</span><span class="s2">"```python</span><span class="se">\n</span><span class="si">{</span><span class="n">code</span><span class="si">}</span><span class="s2">```"</span><span class="p">))</span>
+
+<span class="n">show_source</span><span class="p">(</span><span class="n">ru</span><span class="o">.</span><span class="n">load_raw</span><span class="p">,</span> <span class="n">ru</span><span class="o">.</span><span class="n">clean_transactions</span><span class="p">,</span> <span class="n">ru</span><span class="o">.</span><span class="n">invoice_table</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"비상품 코드:"</span><span class="p">,</span> <span class="s2">", "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="n">ru</span><span class="o">.</span><span class="n">NON_PRODUCT_CODES</span><span class="p">)))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">load_raw</span><span class="p">(</span><span class="n">data_dir</span><span class="p">:</span> <span class="n">Path</span> <span class="o">=</span> <span class="n">DATA_DIR</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Return the raw transactions (1,067,371 rows, both sheets stacked).</span>
+
+<span class="sd">    Reading the xlsx takes ~30 s, so the first call caches a gzip CSV and every</span>
+<span class="sd">    later call reads that cache.</span>
+<span class="sd">    """</span>
+    <span class="n">data_dir</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">data_dir</span><span class="p">)</span>
+    <span class="n">cache</span> <span class="o">=</span> <span class="n">data_dir</span> <span class="o">/</span> <span class="n">CACHE_CSV</span>
+    <span class="k">if</span> <span class="n">cache</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+        <span class="n">raw</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span>
+            <span class="n">cache</span><span class="p">,</span> <span class="n">parse_dates</span><span class="o">=</span><span class="p">[</span><span class="s2">"InvoiceDate"</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="p">{</span><span class="s2">"Invoice"</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="s2">"StockCode"</span><span class="p">:</span> <span class="nb">str</span><span class="p">}</span>
+        <span class="p">)</span>
+        <span class="k">return</span> <span class="n">raw</span>
+    <span class="n">xlsx</span> <span class="o">=</span> <span class="n">download_raw</span><span class="p">(</span><span class="n">data_dir</span><span class="p">)</span>
+    <span class="n">sheets</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_excel</span><span class="p">(</span><span class="n">xlsx</span><span class="p">,</span> <span class="n">sheet_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">engine</span><span class="o">=</span><span class="s2">"openpyxl"</span><span class="p">)</span>
+    <span class="n">raw</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">(</span><span class="n">sheets</span><span class="o">.</span><span class="n">values</span><span class="p">(),</span> <span class="n">ignore_index</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">raw</span><span class="p">[</span><span class="s2">"Invoice"</span><span class="p">]</span> <span class="o">=</span> <span class="n">raw</span><span class="p">[</span><span class="s2">"Invoice"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span>
+    <span class="n">raw</span><span class="p">[</span><span class="s2">"StockCode"</span><span class="p">]</span> <span class="o">=</span> <span class="n">raw</span><span class="p">[</span><span class="s2">"StockCode"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span>
+    <span class="n">raw</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">cache</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">raw</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">clean_transactions</span><span class="p">(</span>
+    <span class="n">raw</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">drop_duplicates</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span> <span class="n">drop_non_product</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Clean raw rows and return (clean_rows, report).</span>
+
+<span class="sd">    Rules, applied in this order (the report counts the rows each one removes):</span>
+<span class="sd">      1. cancellations: invoice numbers starting with "C" are returns/cancels</span>
+<span class="sd">      2. missing Customer ID: we cannot tell who bought, so RFM is impossible</span>
+<span class="sd">      3. non-positive quantity or price: stock adjustments, not real purchases</span>
+<span class="sd">      4. non-product lines (optional, default on): StockCodes in NON_PRODUCT_CODES.</span>
+<span class="sd">         An invoice made only of such lines (e.g. postage only) disappears, so it</span>
+<span class="sd">         is not counted as an order or as a repurchase.</span>
+<span class="sd">      5. exact duplicate rows (optional, default on): treated as double entries.</span>
+<span class="sd">         They could also be a customer scanning the same item twice at the same</span>
+<span class="sd">         second, so the team should look at the report before deciding.</span>
+<span class="sd">    Adds an `amount` column (quantity x price) and a clean integer customer_id.</span>
+<span class="sd">    """</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="n">raw</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="n">_RENAME</span><span class="p">)</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="n">report</span> <span class="o">=</span> <span class="p">[(</span><span class="s2">"raw rows"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">))]</span>
+
+    <span class="n">is_cancel</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"invoice"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"C"</span><span class="p">)</span>
+    <span class="n">report</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"removed: cancellations (invoice starts with C)"</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">is_cancel</span><span class="o">.</span><span class="n">sum</span><span class="p">())))</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="o">~</span><span class="n">is_cancel</span><span class="p">]</span>
+
+    <span class="n">missing_id</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"customer_id"</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span>
+    <span class="n">report</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"removed: missing customer id"</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">missing_id</span><span class="o">.</span><span class="n">sum</span><span class="p">())))</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="o">~</span><span class="n">missing_id</span><span class="p">]</span>
+
+    <span class="n">bad</span> <span class="o">=</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"quantity"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">)</span> <span class="o">|</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"price"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="n">report</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"removed: quantity &lt;= 0 or price &lt;= 0"</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">bad</span><span class="o">.</span><span class="n">sum</span><span class="p">())))</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="o">~</span><span class="n">bad</span><span class="p">]</span>
+
+    <span class="k">if</span> <span class="n">drop_non_product</span><span class="p">:</span>
+        <span class="n">non_product</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"stock_code"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">NON_PRODUCT_CODES</span><span class="p">)</span>
+        <span class="n">report</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"removed: non-product lines (postage, fees, manual)"</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">non_product</span><span class="o">.</span><span class="n">sum</span><span class="p">())))</span>
+        <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="o">~</span><span class="n">non_product</span><span class="p">]</span>
+
+    <span class="k">if</span> <span class="n">drop_duplicates</span><span class="p">:</span>
+        <span class="n">dup</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">duplicated</span><span class="p">()</span>
+        <span class="n">report</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"removed: exact duplicate rows"</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">dup</span><span class="o">.</span><span class="n">sum</span><span class="p">())))</span>
+        <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="o">~</span><span class="n">dup</span><span class="p">]</span>
+
+    <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span>
+        <span class="n">customer_id</span><span class="o">=</span><span class="n">df</span><span class="p">[</span><span class="s2">"customer_id"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">"int64"</span><span class="p">),</span>
+        <span class="n">amount</span><span class="o">=</span><span class="n">df</span><span class="p">[</span><span class="s2">"quantity"</span><span class="p">]</span> <span class="o">*</span> <span class="n">df</span><span class="p">[</span><span class="s2">"price"</span><span class="p">],</span>
+    <span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">report</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"clean rows"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">)))</span>
+    <span class="k">return</span> <span class="n">df</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">report</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"step"</span><span class="p">,</span> <span class="s2">"rows"</span><span class="p">])</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">invoice_table</span><span class="p">(</span><span class="n">clean</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Collapse line items to one row per (customer, invoice).</span>
+
+<span class="sd">    This is the team-wide base table: columns == INVOICE_COLUMNS. Frequency (F)</span>
+<span class="sd">    counts invoices, not line items, so everything downstream starts here.</span>
+<span class="sd">    """</span>
+    <span class="n">inv</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">clean</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"customer_id"</span><span class="p">,</span> <span class="s2">"invoice"</span><span class="p">],</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">invoice_date</span><span class="o">=</span><span class="p">(</span><span class="s2">"invoice_date"</span><span class="p">,</span> <span class="s2">"min"</span><span class="p">),</span> <span class="n">amount</span><span class="o">=</span><span class="p">(</span><span class="s2">"amount"</span><span class="p">,</span> <span class="s2">"sum"</span><span class="p">))</span>
+        <span class="o">.</span><span class="n">sort_values</span><span class="p">([</span><span class="s2">"customer_id"</span><span class="p">,</span> <span class="s2">"invoice_date"</span><span class="p">])</span>
+        <span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">inv</span><span class="p">[</span><span class="n">INVOICE_COLUMNS</span><span class="p">]</span>
+</pre></div>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>비상품 코드: ADJUST, ADJUST2, AMAZONFEE, B, BANK CHARGES, C2, CRUK, D, DOT, M, PADS, POST, S, TEST001, TEST002
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c5bed551">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -8185,10 +8326,11 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [5]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">order_value</span> <span class="o">=</span> <span class="n">inv</span><span class="p">[</span><span class="s2">"amount"</span><span class="p">]</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 주문서 금액과 상품 한 줄의 수량 분포를 확인한다 (도매 거래의 특징)</span>
+<span class="n">order_value</span> <span class="o">=</span> <span class="n">inv</span><span class="p">[</span><span class="s2">"amount"</span><span class="p">]</span>
 <span class="n">line_qty</span> <span class="o">=</span> <span class="n">clean</span><span class="p">[</span><span class="s2">"quantity"</span><span class="p">]</span>
 <span class="n">b2b</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span>
     <span class="s2">"order value median (GBP)"</span><span class="p">:</span> <span class="n">order_value</span><span class="o">.</span><span class="n">median</span><span class="p">(),</span>
@@ -8300,7 +8442,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="ch4"></a></p>
-<h2 id="4.-%ED%83%90%EC%83%89%EC%A0%81-%EB%B6%84%EC%84%9D:-%EC%96%B8%EC%A0%9C,-%EB%88%84%EA%B0%80,-%EC%96%B4%EB%94%94%EC%84%9C-%EC%82%AC%EB%8A%94%EA%B0%80-(%EB%8B%B4%EB%8B%B9:-A)">4. 탐색적 분석: 언제, 누가, 어디서 사는가 (담당: A)<a class="anchor-link" href="#4.-%ED%83%90%EC%83%89%EC%A0%81-%EB%B6%84%EC%84%9D:-%EC%96%B8%EC%A0%9C,-%EB%88%84%EA%B0%80,-%EC%96%B4%EB%94%94%EC%84%9C-%EC%82%AC%EB%8A%94%EA%B0%80-(%EB%8B%B4%EB%8B%B9:-A)">¶</a></h2><p>어느 시기에 주문이 몰릴까? 소수의 거래처가 매출에서 차지하는 비중은 얼마나 될까? 첫 주문 뒤에는 언제 다시 주문할까? 이런 패턴을 먼저 파악하면 예측에 쓸 기준일을 정하고 결과를 해석하는 데 도움이 된다.</p>
+<h2 id="4.-%ED%83%90%EC%83%89%EC%A0%81-%EB%B6%84%EC%84%9D:-%EC%96%B8%EC%A0%9C,-%EB%88%84%EA%B0%80,-%EC%96%B4%EB%94%94%EC%84%9C-%EC%82%AC%EB%8A%94%EA%B0%80">4. 탐색적 분석: 언제, 누가, 어디서 사는가<a class="anchor-link" href="#4.-%ED%83%90%EC%83%89%EC%A0%81-%EB%B6%84%EC%84%9D:-%EC%96%B8%EC%A0%9C,-%EB%88%84%EA%B0%80,-%EC%96%B4%EB%94%94%EC%84%9C-%EC%82%AC%EB%8A%94%EA%B0%80">¶</a></h2><p>어느 시기에 주문이 몰릴까? 소수의 거래처가 매출에서 차지하는 비중은 얼마나 될까? 첫 주문 뒤에는 언제 다시 주문할까? 이런 패턴을 먼저 파악하면 예측에 쓸 기준일을 정하고 결과를 해석하는 데 도움이 된다.</p>
 <p><em>입문:</em> <a href="https://pandas.pydata.org/docs/user_guide/groupby.html">pandas 그룹 연산 안내</a> · <em>심화:</em> <a href="https://en.wikipedia.org/wiki/Pareto_principle">파레토 법칙</a>, <a href="https://en.wikipedia.org/wiki/Cohort_analysis">코호트 분석</a></p>
 </div>
 </div>
@@ -8310,7 +8452,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [5]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">monthly</span> <span class="o">=</span> <span class="p">(</span><span class="n">inv</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">month</span><span class="o">=</span><span class="n">inv</span><span class="p">[</span><span class="s2">"invoice_date"</span><span class="p">]</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">to_period</span><span class="p">(</span><span class="s2">"M"</span><span class="p">))</span>
@@ -8367,10 +8509,11 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">spend</span> <span class="o">=</span> <span class="n">inv</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"customer_id"</span><span class="p">)[</span><span class="s2">"amount"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 거래처를 매출순으로 정렬해 누적 매출 비중(파레토 곡선)을 그린다</span>
+<span class="n">spend</span> <span class="o">=</span> <span class="n">inv</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"customer_id"</span><span class="p">)[</span><span class="s2">"amount"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
 <span class="n">cum_share</span> <span class="o">=</span> <span class="n">spend</span><span class="o">.</span><span class="n">cumsum</span><span class="p">()</span> <span class="o">/</span> <span class="n">spend</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
 <span class="n">cust_share</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">spend</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">spend</span><span class="p">)</span>
 <span class="n">top</span> <span class="o">=</span> <span class="p">{</span><span class="n">p</span><span class="p">:</span> <span class="n">cum_share</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="nb">int</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">spend</span><span class="p">)</span> <span class="o">*</span> <span class="n">p</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">0.01</span><span class="p">,</span> <span class="mf">0.10</span><span class="p">,</span> <span class="mf">0.20</span><span class="p">)}</span>
@@ -8427,10 +8570,11 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">by_country</span> <span class="o">=</span> <span class="p">(</span><span class="n">clean</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"country"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 국가별 거래처 수와 매출 비중을 비교한다</span>
+<span class="n">by_country</span> <span class="o">=</span> <span class="p">(</span><span class="n">clean</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"country"</span><span class="p">)</span>
                   <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">customers</span><span class="o">=</span><span class="p">(</span><span class="s2">"customer_id"</span><span class="p">,</span> <span class="s2">"nunique"</span><span class="p">),</span> <span class="n">revenue</span><span class="o">=</span><span class="p">(</span><span class="s2">"amount"</span><span class="p">,</span> <span class="s2">"sum"</span><span class="p">))</span>
                   <span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"revenue"</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
 <span class="n">by_country</span><span class="p">[</span><span class="s2">"revenue_share"</span><span class="p">]</span> <span class="o">=</span> <span class="n">by_country</span><span class="p">[</span><span class="s2">"revenue"</span><span class="p">]</span> <span class="o">/</span> <span class="n">by_country</span><span class="p">[</span><span class="s2">"revenue"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
@@ -8457,7 +8601,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[7]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[8]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8560,7 +8704,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 첫 주문 달(코호트)별로, 그 뒤 m개월째에 주문한 거래처 비율</span>
@@ -8632,10 +8776,155 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="ch5"></a></p>
-<h2 id="5.-RFM%EA%B3%BC-%EA%B8%B0%EC%A4%80%EC%9D%BC:-%EA%B3%BC%EA%B1%B0%EB%A7%8C-%EB%B3%B4%EA%B3%A0-%EB%AF%B8%EB%9E%98%EB%A5%BC-%EB%A7%9E%ED%9E%8C%EB%8B%A4-(%EB%8B%B4%EB%8B%B9:-A)">5. RFM과 기준일: 과거만 보고 미래를 맞힌다 (담당: A)<a class="anchor-link" href="#5.-RFM%EA%B3%BC-%EA%B8%B0%EC%A4%80%EC%9D%BC:-%EA%B3%BC%EA%B1%B0%EB%A7%8C-%EB%B3%B4%EA%B3%A0-%EB%AF%B8%EB%9E%98%EB%A5%BC-%EB%A7%9E%ED%9E%8C%EB%8B%A4-(%EB%8B%B4%EB%8B%B9:-A)">¶</a></h2><p>기준일 전날까지의 주문 기록으로 R·F·M을 계산한다. R은 마지막 주문 이후 지난 일수, F는 주문서 수, M은 지금까지 주문한 총금액이다. 기준일부터 90일 안에 주문서가 1건 이상 있으면 정답(재주문)을 1로 표시한다.</p>
+<h2 id="5.-RFM%EA%B3%BC-%EA%B8%B0%EC%A4%80%EC%9D%BC:-%EA%B3%BC%EA%B1%B0%EB%A7%8C-%EB%B3%B4%EA%B3%A0-%EB%AF%B8%EB%9E%98%EB%A5%BC-%EB%A7%9E%ED%9E%8C%EB%8B%A4">5. RFM과 기준일: 과거만 보고 미래를 맞힌다<a class="anchor-link" href="#5.-RFM%EA%B3%BC-%EA%B8%B0%EC%A4%80%EC%9D%BC:-%EA%B3%BC%EA%B1%B0%EB%A7%8C-%EB%B3%B4%EA%B3%A0-%EB%AF%B8%EB%9E%98%EB%A5%BC-%EB%A7%9E%ED%9E%8C%EB%8B%A4">¶</a></h2><p>기준일 전날까지의 주문 기록으로 R·F·M을 계산한다. R은 마지막 주문 이후 지난 일수, F는 주문서 수, M은 지금까지 주문한 총금액이다. 기준일부터 90일 안에 주문서가 1건 이상 있으면 정답(재주문)을 1로 표시한다.</p>
 <p>기준일 이후의 정보가 특징에 섞이는 현상을 <strong>데이터 누수</strong>라고 한다. 이 경우 모델이 예측할 때 이미 결과의 일부를 알고 있어 예측 성능이 실제보다 과대평가된다. 이를 점검하기 위해 각 데이터셋에서 <code>ru.assert_no_leakage</code>로 R과 F를 다시 계산해 기존 값과 비교한다.</p>
 <p>세 기준일은 각각 역할이 다르다. S1에서 모델을 학습하고 S2에서 설정을 선택한 뒤, S3에서 <strong>한 번만</strong> 시험한다. 데이터가 2011-12-09에 끝나므로 90일 정답 구간을 모두 관측할 수 있는 마지막 기준일은 S3 무렵이다.</p>
 <p><em>입문:</em> <a href="https://scikit-learn.org/stable/common_pitfalls.html#data-leakage">scikit-learn: 데이터 누수</a> · <em>심화:</em> <a href="https://www.brucehardie.com/papers/rfm_clv_2005-02-16.pdf">Fader, Hardie &amp; Lee (2005), RFM and CLV</a></p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ebc16538">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h4 id="%EA%B8%B0%EC%A4%80%EC%9D%BC%EB%A1%9C-%EA%B3%BC%EA%B1%B0%EC%99%80-%EB%AF%B8%EB%9E%98%EB%A5%BC-%EB%82%98%EB%88%84%EB%8A%94-%EC%BD%94%EB%93%9C">기준일로 과거와 미래를 나누는 코드<a class="anchor-link" href="#%EA%B8%B0%EC%A4%80%EC%9D%BC%EB%A1%9C-%EA%B3%BC%EA%B1%B0%EC%99%80-%EB%AF%B8%EB%9E%98%EB%A5%BC-%EB%82%98%EB%88%84%EB%8A%94-%EC%BD%94%EB%93%9C">¶</a></h4><p><code>build_features</code>는 기준일 <strong>이전</strong>의 주문만으로 특징을 만들고, <code>build_labels</code>는 기준일 <strong>이후</strong> 90일만 본다. <code>assert_no_leakage</code>는 두 구간이 섞이지 않았는지 검사한다.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8dbf8397">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 특징·정답 생성과 누수 검사 함수</span>
+<span class="n">show_source</span><span class="p">(</span><span class="n">ru</span><span class="o">.</span><span class="n">build_features</span><span class="p">,</span> <span class="n">ru</span><span class="o">.</span><span class="n">build_labels</span><span class="p">,</span> <span class="n">ru</span><span class="o">.</span><span class="n">make_dataset</span><span class="p">,</span> <span class="n">ru</span><span class="o">.</span><span class="n">assert_no_leakage</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">build_features</span><span class="p">(</span><span class="n">inv</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">snapshot</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Per-customer features from invoices strictly BEFORE `snapshot`.</span>
+
+<span class="sd">    Index: customer_id (only customers with at least one invoice before the date).</span>
+<span class="sd">    Columns:</span>
+<span class="sd">      R                 days since the last invoice (smaller = more recent)</span>
+<span class="sd">      F                 number of invoices</span>
+<span class="sd">      M                 total spend</span>
+<span class="sd">      avg_order_value   M / F</span>
+<span class="sd">      T                 days since the first invoice (customer "age")</span>
+<span class="sd">      recency_bgnbd     days between first and last invoice  (BG/NBD "recency";</span>
+<span class="sd">                        NOT the same as R - see the plan, section 3-7)</span>
+<span class="sd">      frequency_bgnbd   F - 1, i.e. repeat purchases only</span>
+<span class="sd">      repeat_avg_amount mean invoice amount excluding the first invoice (0 if none);</span>
+<span class="sd">                        the Gamma-Gamma model uses this</span>
+<span class="sd">    """</span>
+    <span class="n">snap</span> <span class="o">=</span> <span class="n">_ts</span><span class="p">(</span><span class="n">snapshot</span><span class="p">)</span>
+    <span class="n">past</span> <span class="o">=</span> <span class="n">inv</span><span class="p">[</span><span class="n">inv</span><span class="p">[</span><span class="s2">"invoice_date"</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">snap</span><span class="p">]</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="n">past</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"customer_id"</span><span class="p">)</span>
+    <span class="n">feats</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span>
+        <span class="n">first</span><span class="o">=</span><span class="p">(</span><span class="s2">"invoice_date"</span><span class="p">,</span> <span class="s2">"min"</span><span class="p">),</span>
+        <span class="n">last</span><span class="o">=</span><span class="p">(</span><span class="s2">"invoice_date"</span><span class="p">,</span> <span class="s2">"max"</span><span class="p">),</span>
+        <span class="n">F</span><span class="o">=</span><span class="p">(</span><span class="s2">"invoice"</span><span class="p">,</span> <span class="s2">"nunique"</span><span class="p">),</span>
+        <span class="n">M</span><span class="o">=</span><span class="p">(</span><span class="s2">"amount"</span><span class="p">,</span> <span class="s2">"sum"</span><span class="p">),</span>
+    <span class="p">)</span>
+    <span class="n">first_amount</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">past</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"invoice_date"</span><span class="p">)</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"customer_id"</span><span class="p">)[</span><span class="s2">"amount"</span><span class="p">]</span><span class="o">.</span><span class="n">first</span><span class="p">()</span>
+    <span class="p">)</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="n">feats</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+    <span class="n">out</span><span class="p">[</span><span class="s2">"R"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">snap</span> <span class="o">-</span> <span class="n">feats</span><span class="p">[</span><span class="s2">"last"</span><span class="p">])</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">days</span>
+    <span class="n">out</span><span class="p">[</span><span class="s2">"F"</span><span class="p">]</span> <span class="o">=</span> <span class="n">feats</span><span class="p">[</span><span class="s2">"F"</span><span class="p">]</span>
+    <span class="n">out</span><span class="p">[</span><span class="s2">"M"</span><span class="p">]</span> <span class="o">=</span> <span class="n">feats</span><span class="p">[</span><span class="s2">"M"</span><span class="p">]</span>
+    <span class="n">out</span><span class="p">[</span><span class="s2">"avg_order_value"</span><span class="p">]</span> <span class="o">=</span> <span class="n">feats</span><span class="p">[</span><span class="s2">"M"</span><span class="p">]</span> <span class="o">/</span> <span class="n">feats</span><span class="p">[</span><span class="s2">"F"</span><span class="p">]</span>
+    <span class="n">out</span><span class="p">[</span><span class="s2">"T"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">snap</span> <span class="o">-</span> <span class="n">feats</span><span class="p">[</span><span class="s2">"first"</span><span class="p">])</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">days</span>
+    <span class="n">out</span><span class="p">[</span><span class="s2">"recency_bgnbd"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">feats</span><span class="p">[</span><span class="s2">"last"</span><span class="p">]</span> <span class="o">-</span> <span class="n">feats</span><span class="p">[</span><span class="s2">"first"</span><span class="p">])</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">days</span>
+    <span class="n">out</span><span class="p">[</span><span class="s2">"frequency_bgnbd"</span><span class="p">]</span> <span class="o">=</span> <span class="n">feats</span><span class="p">[</span><span class="s2">"F"</span><span class="p">]</span> <span class="o">-</span> <span class="mi">1</span>
+    <span class="n">repeats</span> <span class="o">=</span> <span class="p">(</span><span class="n">feats</span><span class="p">[</span><span class="s2">"F"</span><span class="p">]</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
+    <span class="n">out</span><span class="p">[</span><span class="s2">"repeat_avg_amount"</span><span class="p">]</span> <span class="o">=</span> <span class="p">((</span><span class="n">feats</span><span class="p">[</span><span class="s2">"M"</span><span class="p">]</span> <span class="o">-</span> <span class="n">first_amount</span><span class="p">)</span> <span class="o">/</span> <span class="n">repeats</span><span class="p">)</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)</span>
+    <span class="n">out</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="s2">"customer_id"</span>
+    <span class="k">return</span> <span class="n">out</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">build_labels</span><span class="p">(</span>
+    <span class="n">inv</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">snapshot</span><span class="p">,</span> <span class="n">days</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">LABEL_DAYS</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Per-customer outcome from invoices in [snapshot, snapshot + days).</span>
+
+<span class="sd">    Returns only customers who bought in the window, with columns</span>
+<span class="sd">    future_orders and future_revenue. Use make_dataset() to align this with the</span>
+<span class="sd">    features (customers who did not buy get 0 / repurchase = 0 there).</span>
+
+<span class="sd">    Raises ValueError if the window extends past the end of the data: the label</span>
+<span class="sd">    would silently count "no purchase" for days we never observed.</span>
+<span class="sd">    """</span>
+    <span class="n">snap</span> <span class="o">=</span> <span class="n">_ts</span><span class="p">(</span><span class="n">snapshot</span><span class="p">)</span>
+    <span class="n">end</span> <span class="o">=</span> <span class="n">snap</span> <span class="o">+</span> <span class="n">pd</span><span class="o">.</span><span class="n">Timedelta</span><span class="p">(</span><span class="n">days</span><span class="o">=</span><span class="n">days</span><span class="p">)</span>
+    <span class="n">last_day</span> <span class="o">=</span> <span class="n">inv</span><span class="p">[</span><span class="s2">"invoice_date"</span><span class="p">]</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="o">.</span><span class="n">normalize</span><span class="p">()</span> <span class="o">+</span> <span class="n">pd</span><span class="o">.</span><span class="n">Timedelta</span><span class="p">(</span><span class="n">days</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">end</span> <span class="o">&gt;</span> <span class="n">last_day</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">"Label window [</span><span class="si">{</span><span class="n">snap</span><span class="o">.</span><span class="n">date</span><span class="p">()</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="n">end</span><span class="o">.</span><span class="n">date</span><span class="p">()</span><span class="si">}</span><span class="s2">) goes past the data end "</span>
+            <span class="sa">f</span><span class="s2">"(</span><span class="si">{</span><span class="n">inv</span><span class="p">[</span><span class="s1">'invoice_date'</span><span class="p">]</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="si">}</span><span class="s2">). Choose an earlier snapshot."</span>
+        <span class="p">)</span>
+    <span class="n">future</span> <span class="o">=</span> <span class="n">inv</span><span class="p">[(</span><span class="n">inv</span><span class="p">[</span><span class="s2">"invoice_date"</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="n">snap</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">inv</span><span class="p">[</span><span class="s2">"invoice_date"</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">end</span><span class="p">)]</span>
+    <span class="n">lab</span> <span class="o">=</span> <span class="n">future</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"customer_id"</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span>
+        <span class="n">future_orders</span><span class="o">=</span><span class="p">(</span><span class="s2">"invoice"</span><span class="p">,</span> <span class="s2">"nunique"</span><span class="p">),</span> <span class="n">future_revenue</span><span class="o">=</span><span class="p">(</span><span class="s2">"amount"</span><span class="p">,</span> <span class="s2">"sum"</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="n">lab</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="s2">"customer_id"</span>
+    <span class="k">return</span> <span class="n">lab</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">make_dataset</span><span class="p">(</span><span class="n">inv</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">snapshot</span><span class="p">,</span> <span class="n">days</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">LABEL_DAYS</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Features + labels for one snapshot: the table every method starts from.</span>
+
+<span class="sd">    One row per customer who had history before the snapshot. Extra columns:</span>
+<span class="sd">      repurchase       1 if the customer bought at least once in the window</span>
+<span class="sd">      future_orders    number of invoices in the window (0 if none)</span>
+<span class="sd">      future_revenue   spend in the window (0 if none); use THIS, not M, for H2</span>
+<span class="sd">      snapshot         the snapshot date (Timestamp)</span>
+<span class="sd">    """</span>
+    <span class="n">feats</span> <span class="o">=</span> <span class="n">build_features</span><span class="p">(</span><span class="n">inv</span><span class="p">,</span> <span class="n">snapshot</span><span class="p">)</span>
+    <span class="n">labels</span> <span class="o">=</span> <span class="n">build_labels</span><span class="p">(</span><span class="n">inv</span><span class="p">,</span> <span class="n">snapshot</span><span class="p">,</span> <span class="n">days</span><span class="p">)</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">feats</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+    <span class="n">labels</span> <span class="o">=</span> <span class="n">labels</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)</span>
+    <span class="n">data</span> <span class="o">=</span> <span class="n">feats</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">labels</span><span class="p">)</span>
+    <span class="n">data</span><span class="p">[</span><span class="s2">"future_orders"</span><span class="p">]</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s2">"future_orders"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+    <span class="n">data</span><span class="p">[</span><span class="s2">"repurchase"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="s2">"future_orders"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+    <span class="n">data</span><span class="p">[</span><span class="s2">"snapshot"</span><span class="p">]</span> <span class="o">=</span> <span class="n">_ts</span><span class="p">(</span><span class="n">snapshot</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">data</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">assert_no_leakage</span><span class="p">(</span><span class="n">inv</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">snapshot</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Sanity checks; call this in every notebook after make_dataset().</span>
+
+<span class="sd">    Re-derives R and F from scratch using only pre-snapshot invoices and</span>
+<span class="sd">    compares them with the dataset, and confirms the label never uses a date</span>
+<span class="sd">    before the snapshot.</span>
+<span class="sd">    """</span>
+    <span class="n">snap</span> <span class="o">=</span> <span class="n">_ts</span><span class="p">(</span><span class="n">snapshot</span><span class="p">)</span>
+    <span class="n">past</span> <span class="o">=</span> <span class="n">inv</span><span class="p">[</span><span class="n">inv</span><span class="p">[</span><span class="s2">"invoice_date"</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">snap</span><span class="p">]</span>
+    <span class="k">assert</span> <span class="nb">set</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">index</span><span class="p">)</span> <span class="o">==</span> <span class="nb">set</span><span class="p">(</span><span class="n">past</span><span class="p">[</span><span class="s2">"customer_id"</span><span class="p">]),</span> <span class="s2">"customer set != pre-snapshot buyers"</span>
+    <span class="n">check</span> <span class="o">=</span> <span class="n">past</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"customer_id"</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span>
+        <span class="n">last</span><span class="o">=</span><span class="p">(</span><span class="s2">"invoice_date"</span><span class="p">,</span> <span class="s2">"max"</span><span class="p">),</span> <span class="n">F</span><span class="o">=</span><span class="p">(</span><span class="s2">"invoice"</span><span class="p">,</span> <span class="s2">"nunique"</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="k">assert</span> <span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="s2">"F"</span><span class="p">]</span> <span class="o">==</span> <span class="n">check</span><span class="p">[</span><span class="s2">"F"</span><span class="p">]</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">index</span><span class="p">))</span><span class="o">.</span><span class="n">all</span><span class="p">(),</span> <span class="s2">"F uses a wrong window"</span>
+    <span class="n">r_expected</span> <span class="o">=</span> <span class="p">(</span><span class="n">snap</span> <span class="o">-</span> <span class="n">check</span><span class="p">[</span><span class="s2">"last"</span><span class="p">])</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">days</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="s2">"R"</span><span class="p">]</span> <span class="o">==</span> <span class="n">r_expected</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">(),</span> <span class="s2">"R uses a wrong window"</span>
+    <span class="k">assert</span> <span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="s2">"R"</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">(),</span> <span class="s2">"negative R means a future invoice leaked into features"</span>
+    <span class="k">assert</span> <span class="n">data</span><span class="p">[</span><span class="s2">"repurchase"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span><span class="o">.</span><span class="n">all</span><span class="p">()</span>
+</pre></div>
+</div>
 </div>
 </div>
 </div>
@@ -8644,10 +8933,11 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">snap_table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 기준일 세 개의 특징·정답 구간과 재주문율을 표와 그림으로 확인한다</span>
+<span class="n">snap_table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
     <span class="n">name</span><span class="p">:</span> <span class="p">{</span><span class="s2">"snapshot"</span><span class="p">:</span> <span class="nb">str</span><span class="p">(</span><span class="n">pd</span><span class="o">.</span><span class="n">Timestamp</span><span class="p">(</span><span class="n">ru</span><span class="o">.</span><span class="n">SNAPSHOTS</span><span class="p">[</span><span class="n">name</span><span class="p">])</span><span class="o">.</span><span class="n">date</span><span class="p">()),</span>
            <span class="s2">"label window ends"</span><span class="p">:</span> <span class="nb">str</span><span class="p">((</span><span class="n">pd</span><span class="o">.</span><span class="n">Timestamp</span><span class="p">(</span><span class="n">ru</span><span class="o">.</span><span class="n">SNAPSHOTS</span><span class="p">[</span><span class="n">name</span><span class="p">])</span> <span class="o">+</span> <span class="n">pd</span><span class="o">.</span><span class="n">Timedelta</span><span class="p">(</span><span class="n">days</span><span class="o">=</span><span class="n">ru</span><span class="o">.</span><span class="n">LABEL_DAYS</span><span class="p">))</span><span class="o">.</span><span class="n">date</span><span class="p">()),</span>
            <span class="s2">"customers"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">d</span><span class="p">),</span> <span class="s2">"repurchasers"</span><span class="p">:</span> <span class="nb">int</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="s2">"repurchase"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span>
@@ -8761,10 +9051,11 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">d</span> <span class="o">=</span> <span class="n">datasets</span><span class="p">[</span><span class="s2">"S2"</span><span class="p">]</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># R·F·M 분포(로그)를 보고, 최근성 5구간별 재주문율을 구한다</span>
+<span class="n">d</span> <span class="o">=</span> <span class="n">datasets</span><span class="p">[</span><span class="s2">"S2"</span><span class="p">]</span>
 <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
 <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">col</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span> <span class="p">[</span><span class="s2">"R"</span><span class="p">,</span> <span class="s2">"F"</span><span class="p">,</span> <span class="s2">"M"</span><span class="p">]):</span>
     <span class="n">a</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">log1p</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="n">col</span><span class="p">]),</span> <span class="n">bins</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"#4C72B0"</span><span class="p">);</span> <span class="n">a</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s2">"log(1 + </span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2">) at S2"</span><span class="p">)</span>
@@ -8789,7 +9080,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[10]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[12]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8870,7 +9161,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="ch6"></a></p>
-<h2 id="6.-%EB%B0%A9%EB%B2%95-%E2%91%A0:-%EA%B7%9C%EC%B9%99-%EA%B8%B0%EB%B0%98-RFM-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8%EC%99%80-%EA%B0%80%EC%84%A4-H1%C2%B7H2-(%EB%8B%B4%EB%8B%B9:-B)">6. 방법 ①: 규칙 기반 RFM 세그먼트와 가설 H1·H2 (담당: B)<a class="anchor-link" href="#6.-%EB%B0%A9%EB%B2%95-%E2%91%A0:-%EA%B7%9C%EC%B9%99-%EA%B8%B0%EB%B0%98-RFM-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8%EC%99%80-%EA%B0%80%EC%84%A4-H1%C2%B7H2-(%EB%8B%B4%EB%8B%B9:-B)">¶</a></h2><p>최근에 한 번 주문한 거래처와 꾸준히 주문해 온 거래처를 어떻게 구분할 수 있을까? 첫 번째 방법은 사람이 정한 규칙으로 거래처를 분류하는 것이다. R·F·M을 점수로 바꾼 뒤 R과 F의 점수 조합에 따라 거래처를 Champions, Loyal, Recent, At risk, Lost / Low의 다섯 세그먼트로 나눈다. 영업팀이 분류 기준을 쉽게 이해하고 활용할 수 있다는 장점이 있다.</p>
+<h2 id="6.-%EB%B0%A9%EB%B2%95-%E2%91%A0:-%EA%B7%9C%EC%B9%99-%EA%B8%B0%EB%B0%98-RFM-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8%EC%99%80-%EA%B0%80%EC%84%A4-H1%C2%B7H2">6. 방법 ①: 규칙 기반 RFM 세그먼트와 가설 H1·H2<a class="anchor-link" href="#6.-%EB%B0%A9%EB%B2%95-%E2%91%A0:-%EA%B7%9C%EC%B9%99-%EA%B8%B0%EB%B0%98-RFM-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8%EC%99%80-%EA%B0%80%EC%84%A4-H1%C2%B7H2">¶</a></h2><p>최근에 한 번 주문한 거래처와 꾸준히 주문해 온 거래처를 어떻게 구분할 수 있을까? 첫 번째 방법은 사람이 정한 규칙으로 거래처를 분류하는 것이다. R·F·M을 점수로 바꾼 뒤 R과 F의 점수 조합에 따라 거래처를 Champions, Loyal, Recent, At risk, Lost / Low의 다섯 세그먼트로 나눈다. 영업팀이 분류 기준을 쉽게 이해하고 활용할 수 있다는 장점이 있다.</p>
 <p>이제 세그먼트에 따라 재구매율과 매출이 얼마나 다른지 가설 검정으로 살펴본다(H1·H2). 기준일이 달라져도 결과가 유지되는지, 데이터를 자동으로 군집화하는 K-means와 비교하면 어떤 차이가 있는지도 확인한다.</p>
 <p><em>입문:</em> <a href="https://en.wikipedia.org/wiki/RFM_(market_research)">RFM 분석(Wikipedia)</a> · <em>심화:</em> <a href="https://www.brucehardie.com/papers/rfm_clv_2005-02-16.pdf">Fader, Hardie &amp; Lee (2005), RFM과 고객 가치</a></p>
 </div>
@@ -8923,7 +9214,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">quintile</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
@@ -8969,7 +9260,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[11]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[13]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9054,10 +9345,11 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">fdist</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="n">name</span><span class="p">:</span> <span class="n">d</span><span class="p">[</span><span class="s2">"F"</span><span class="p">]</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">upper</span><span class="o">=</span><span class="mi">15</span><span class="p">)</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span> <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">seg</span><span class="o">.</span><span class="n">items</span><span class="p">()})</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 기준일별 주문 횟수(F) 분포와 누적 비율: F점수 기준선을 정하는 근거</span>
+<span class="n">fdist</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="n">name</span><span class="p">:</span> <span class="n">d</span><span class="p">[</span><span class="s2">"F"</span><span class="p">]</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">upper</span><span class="o">=</span><span class="mi">15</span><span class="p">)</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span> <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">seg</span><span class="o">.</span><span class="n">items</span><span class="p">()})</span>
 <span class="n">fdist</span><span class="o">.</span><span class="n">index</span> <span class="o">=</span> <span class="p">[</span><span class="nb">str</span><span class="p">(</span><span class="n">i</span><span class="p">)</span> <span class="k">if</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="mi">15</span> <span class="k">else</span> <span class="s2">"15+"</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">fdist</span><span class="o">.</span><span class="n">index</span><span class="p">]</span>
 <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">fdist</span><span class="p">,</span> <span class="p">(</span><span class="n">fdist</span><span class="o">.</span><span class="n">cumsum</span><span class="p">()</span> <span class="o">/</span> <span class="n">fdist</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">add_suffix</span><span class="p">(</span><span class="s2">"_누적"</span><span class="p">)],</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 </pre></div>
@@ -9070,7 +9362,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[12]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[14]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9246,7 +9538,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 같은 F 값인데 F점수가 여러 개로 갈리는지 확인 (세 기준일). 비어 있으면 정상</span>
@@ -9262,7 +9554,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[13]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[15]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9366,10 +9658,11 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">scipy.stats</span><span class="w"> </span><span class="kn">import</span> <span class="n">chi2_contingency</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># H1: 세그먼트와 재주문 여부의 연관성을 카이제곱 검정과 Cramér's V로 확인한다</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.stats</span><span class="w"> </span><span class="kn">import</span> <span class="n">chi2_contingency</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">h1_test</span><span class="p">(</span><span class="n">d</span><span class="p">):</span>
     <span class="n">table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="s2">"segment"</span><span class="p">],</span> <span class="n">d</span><span class="p">[</span><span class="s2">"repurchase"</span><span class="p">])</span>
@@ -9388,7 +9681,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[14]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[16]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9448,7 +9741,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">log_likelihood</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">y</span><span class="p">):</span>
@@ -9477,7 +9770,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[15]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[17]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9558,7 +9851,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.3-H2:-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8%EB%B3%84-%EB%9D%BC%EB%B2%A8-%EA%B5%AC%EA%B0%84-%EB%A7%A4%EC%B6%9C-(Kruskal-Wallis)">6.3 H2: 세그먼트별 라벨 구간 매출 (Kruskal-Wallis)<a class="anchor-link" href="#6.3-H2:-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8%EB%B3%84-%EB%9D%BC%EB%B2%A8-%EA%B5%AC%EA%B0%84-%EB%A7%A4%EC%B6%9C-(Kruskal-Wallis)">¶</a></h3><p>재구매율이 높은 세그먼트는 매출도 높을까? 이번에는 기준일 이후의 매출 분포를 비교한다.</p>
+<h3 id="6.3-H2:-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8%EB%B3%84-%EA%B8%B0%EC%A4%80%EC%9D%BC-%EC%9D%B4%ED%9B%84-90%EC%9D%BC-%EB%A7%A4%EC%B6%9C-(Kruskal-Wallis)">6.3 H2: 세그먼트별 기준일 이후 90일 매출 (Kruskal-Wallis)<a class="anchor-link" href="#6.3-H2:-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8%EB%B3%84-%EA%B8%B0%EC%A4%80%EC%9D%BC-%EC%9D%B4%ED%9B%84-90%EC%9D%BC-%EB%A7%A4%EC%B6%9C-(Kruskal-Wallis)">¶</a></h3><p>재구매율이 높은 세그먼트는 매출도 높을까? 이번에는 기준일 이후의 매출 분포를 비교한다.</p>
 <p><em>입문:</em> <a href="https://en.wikipedia.org/wiki/Kruskal%E2%80%93Wallis_one-way_analysis_of_variance">Kruskal-Wallis 검정(Wikipedia)</a> · <em>심화:</em> <a href="https://scikit-posthocs.readthedocs.io/en/latest/">scikit-posthocs: Dunn 검정</a></p>
 </div>
 </div>
@@ -9568,10 +9861,11 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">h2_test</span><span class="p">(</span><span class="n">d</span><span class="p">):</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># H2: 세그먼트별 이후 90일 매출 분포를 Kruskal-Wallis 검정으로 비교한다</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">h2_test</span><span class="p">(</span><span class="n">d</span><span class="p">):</span>
     <span class="n">groups</span> <span class="o">=</span> <span class="p">[</span><span class="n">g</span><span class="p">[</span><span class="s2">"future_revenue"</span><span class="p">]</span><span class="o">.</span><span class="n">values</span> <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">d</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"segment"</span><span class="p">)]</span>
     <span class="n">h</span><span class="p">,</span> <span class="n">p</span> <span class="o">=</span> <span class="n">kruskal</span><span class="p">(</span><span class="o">*</span><span class="n">groups</span><span class="p">)</span>
     <span class="k">return</span> <span class="p">{</span><span class="s2">"H"</span><span class="p">:</span> <span class="n">h</span><span class="p">,</span> <span class="s2">"p"</span><span class="p">:</span> <span class="n">p</span><span class="p">}</span>
@@ -9587,7 +9881,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[16]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[18]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9639,7 +9933,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">order</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Champions"</span><span class="p">,</span> <span class="s2">"Loyal"</span><span class="p">,</span> <span class="s2">"Recent"</span><span class="p">,</span> <span class="s2">"At risk"</span><span class="p">,</span> <span class="s2">"Lost / Low"</span><span class="p">]</span>
@@ -9661,7 +9955,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[17]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[19]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9717,10 +10011,11 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">dunn</span> <span class="o">=</span> <span class="n">sp</span><span class="o">.</span><span class="n">posthoc_dunn</span><span class="p">(</span><span class="n">seg</span><span class="p">[</span><span class="s2">"S2"</span><span class="p">],</span> <span class="n">val_col</span><span class="o">=</span><span class="s2">"future_revenue"</span><span class="p">,</span> <span class="n">group_col</span><span class="o">=</span><span class="s2">"segment"</span><span class="p">,</span> <span class="n">p_adjust</span><span class="o">=</span><span class="s2">"bonferroni"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Dunn 사후 검정(Bonferroni 보정): 어느 세그먼트 쌍이 다른지 확인한다 (S2)</span>
+<span class="n">dunn</span> <span class="o">=</span> <span class="n">sp</span><span class="o">.</span><span class="n">posthoc_dunn</span><span class="p">(</span><span class="n">seg</span><span class="p">[</span><span class="s2">"S2"</span><span class="p">],</span> <span class="n">val_col</span><span class="o">=</span><span class="s2">"future_revenue"</span><span class="p">,</span> <span class="n">group_col</span><span class="o">=</span><span class="s2">"segment"</span><span class="p">,</span> <span class="n">p_adjust</span><span class="o">=</span><span class="s2">"bonferroni"</span><span class="p">)</span>
 <span class="n">dunn</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">order</span><span class="p">,</span> <span class="n">order</span><span class="p">]</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -9732,7 +10027,7 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[18]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[20]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9812,10 +10107,11 @@ jupyter<span class="w"> </span>notebook<span class="w"> </span>notebooks/final_t
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">seg</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 세 기준일 각각에서 유의하게 구분되지 않는 세그먼트 쌍을 찾는다</span>
+<span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">seg</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
     <span class="n">dn</span> <span class="o">=</span> <span class="n">sp</span><span class="o">.</span><span class="n">posthoc_dunn</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">val_col</span><span class="o">=</span><span class="s2">"future_revenue"</span><span class="p">,</span> <span class="n">group_col</span><span class="o">=</span><span class="s2">"segment"</span><span class="p">,</span> <span class="n">p_adjust</span><span class="o">=</span><span class="s2">"bonferroni"</span><span class="p">)</span>
     <span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">a</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">order</span><span class="p">)</span> <span class="k">for</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">order</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">:]</span> <span class="k">if</span> <span class="n">dn</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="mf">0.05</span><span class="p">]</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="s2">"차이가 유의하지 않은 쌍:"</span><span class="p">,</span> <span class="n">pairs</span> <span class="k">if</span> <span class="n">pairs</span> <span class="k">else</span> <span class="s2">"없음"</span><span class="p">)</span>
@@ -9844,10 +10140,11 @@ S3 차이가 유의하지 않은 쌍: [('Loyal', 'Recent')]
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">15</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="n">sharey</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 세그먼트별 이후 90일 매출을 상자그림으로 비교한다</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">15</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="n">sharey</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">ax</span><span class="p">,</span> <span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">axes</span><span class="p">,</span> <span class="n">seg</span><span class="o">.</span><span class="n">items</span><span class="p">()):</span>
     <span class="n">data</span> <span class="o">=</span> <span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">log1p</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">d</span><span class="p">[</span><span class="s2">"segment"</span><span class="p">]</span> <span class="o">==</span> <span class="n">s</span><span class="p">,</span> <span class="s2">"future_revenue"</span><span class="p">])</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">order</span><span class="p">]</span>
     <span class="n">ax</span><span class="o">.</span><span class="n">boxplot</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">tick_labels</span><span class="o">=</span><span class="n">order</span><span class="p">)</span>
@@ -9880,7 +10177,7 @@ S3 차이가 유의하지 않은 쌍: [('Loyal', 'Recent')]
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="H2-%EA%B2%B0%EA%B3%BC:-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8%EB%B3%84-%EB%9D%BC%EB%B2%A8-%EA%B5%AC%EA%B0%84-%EB%A7%A4%EC%B6%9C">H2 결과: 세그먼트별 라벨 구간 매출<a class="anchor-link" href="#H2-%EA%B2%B0%EA%B3%BC:-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8%EB%B3%84-%EB%9D%BC%EB%B2%A8-%EA%B5%AC%EA%B0%84-%EB%A7%A4%EC%B6%9C">¶</a></h4><p><strong>방법.</strong> 기준일 이후 90일 매출(<code>future_revenue</code>)을 세그먼트별로 비교했다. 주문하지 않은 거래처의 매출은 0으로 기록한다. 매출이 0인 거래처가 많고 일부 거래처의 매출이 커서 분포가 오른쪽으로 치우쳐 있다. 이 때문에 평균을 비교하는 분산분석(ANOVA) 대신 순위를 이용하는 Kruskal-Wallis 검정을 사용했다. 효과 크기는 엡실론 제곱(ε² = H / (n − 1))으로 나타냈다. 어떤 세그먼트 사이에서 차이가 나타나는지는 Dunn 사후 검정으로 확인하고 Bonferroni 보정을 적용했다.</p>
+<h4 id="H2-%EA%B2%B0%EA%B3%BC:-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8%EB%B3%84-%EA%B8%B0%EC%A4%80%EC%9D%BC-%EC%9D%B4%ED%9B%84-90%EC%9D%BC-%EB%A7%A4%EC%B6%9C">H2 결과: 세그먼트별 기준일 이후 90일 매출<a class="anchor-link" href="#H2-%EA%B2%B0%EA%B3%BC:-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8%EB%B3%84-%EA%B8%B0%EC%A4%80%EC%9D%BC-%EC%9D%B4%ED%9B%84-90%EC%9D%BC-%EB%A7%A4%EC%B6%9C">¶</a></h4><p><strong>방법.</strong> 기준일 이후 90일 매출(<code>future_revenue</code>)을 세그먼트별로 비교했다. 주문하지 않은 거래처의 매출은 0으로 기록한다. 매출이 0인 거래처가 많고 일부 거래처의 매출이 커서 분포가 오른쪽으로 치우쳐 있다. 이 때문에 평균을 비교하는 분산분석(ANOVA) 대신 순위를 이용하는 Kruskal-Wallis 검정을 사용했다. 효과 크기는 엡실론 제곱(ε² = H / (n − 1))으로 나타냈다. 어떤 세그먼트 사이에서 차이가 나타나는지는 Dunn 사후 검정으로 확인하고 Bonferroni 보정을 적용했다.</p>
 <p><strong>결과.</strong> 세 기준일 모두 세그먼트별 매출 분포에 유의한 차이가 있었고, 효과도 컸다(S1에서 H = 1096.3, ε² = 0.24, S2에서 H = 1375.2, ε² = 0.28, S3에서 H = 1378.7, ε² = 0.26, 모두 p &lt; 0.001).</p>
 <p>Dunn 사후 검정에서 Champions와 Lost / Low는 세 기준일 모두 다른 모든 세그먼트와 유의한 차이를 보였다. 중간에 위치한 세그먼트 중에는 통계적으로 차이를 확인하기 어려운 쌍도 있었다. S1에서는 Loyal–At risk와 Recent–At risk가, S2와 S3에서는 Loyal–Recent가 여기에 해당했다(S2의 p = 0.051).</p>
 <p><strong>해석.</strong> 기준일이 바뀌어도 향후 매출이 가장 높은 집단(Champions)과 가장 낮은 집단(Lost / Low)은 뚜렷하게 구분됐다. 중간 세그먼트의 차이는 기준일에 따라 달랐다. S1과 S2에서는 Champions를 제외한 모든 세그먼트의 매출 중앙값이 0이었다. 각 집단에서 적어도 절반의 거래처가 90일 동안 주문하지 않았다는 뜻이다.</p>
@@ -9904,10 +10201,11 @@ S3 차이가 유의하지 않은 쌍: [('Loyal', 'Recent')]
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 기준일마다 세그먼트 비율과 재주문율을 구해 안정성을 본다</span>
+<span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
 <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">seg</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
     <span class="n">g</span> <span class="o">=</span> <span class="n">d</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"segment"</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">customers</span><span class="o">=</span><span class="p">(</span><span class="s2">"repurchase"</span><span class="p">,</span> <span class="s2">"size"</span><span class="p">),</span> <span class="n">repurchase_rate</span><span class="o">=</span><span class="p">(</span><span class="s2">"repurchase"</span><span class="p">,</span> <span class="s2">"mean"</span><span class="p">))</span>
     <span class="n">g</span><span class="p">[</span><span class="s2">"share"</span><span class="p">]</span> <span class="o">=</span> <span class="n">g</span><span class="p">[</span><span class="s2">"customers"</span><span class="p">]</span> <span class="o">/</span> <span class="n">g</span><span class="p">[</span><span class="s2">"customers"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
@@ -9925,7 +10223,7 @@ S3 차이가 유의하지 않은 쌍: [('Loyal', 'Recent')]
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[21]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[23]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -10029,7 +10327,7 @@ S3 차이가 유의하지 않은 쌍: [('Loyal', 'Recent')]
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="p">[(</span><span class="s2">"S1"</span><span class="p">,</span> <span class="s2">"S2"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"S2"</span><span class="p">,</span> <span class="s2">"S3"</span><span class="p">)]:</span>
@@ -10107,10 +10405,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">d</span> <span class="o">=</span> <span class="n">seg</span><span class="p">[</span><span class="s2">"S2"</span><span class="p">]</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># R·F·M으로 K-means 군집 5개를 만들고 규칙 세그먼트와의 일치도(ARI)를 잰다</span>
+<span class="n">d</span> <span class="o">=</span> <span class="n">seg</span><span class="p">[</span><span class="s2">"S2"</span><span class="p">]</span>
 <span class="n">X</span> <span class="o">=</span> <span class="n">StandardScaler</span><span class="p">()</span><span class="o">.</span><span class="n">fit_transform</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">log1p</span><span class="p">(</span><span class="n">d</span><span class="p">[[</span><span class="s2">"R"</span><span class="p">,</span> <span class="s2">"F"</span><span class="p">,</span> <span class="s2">"M"</span><span class="p">]]))</span>
 <span class="n">km</span> <span class="o">=</span> <span class="n">KMeans</span><span class="p">(</span><span class="n">n_clusters</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">n_init</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="n">ru</span><span class="o">.</span><span class="n">SEED</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"ARI(K-means, rule segments):"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">adjusted_rand_score</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="s2">"segment"</span><span class="p">],</span> <span class="n">km</span><span class="o">.</span><span class="n">labels_</span><span class="p">),</span> <span class="mi">3</span><span class="p">))</span>
@@ -10137,10 +10436,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [26]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">d</span> <span class="o">=</span> <span class="n">seg</span><span class="p">[</span><span class="s2">"S2"</span><span class="p">]</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 군집 수 k=2~8의 엘보(inertia)와 실루엣 점수를 비교한다</span>
+<span class="n">d</span> <span class="o">=</span> <span class="n">seg</span><span class="p">[</span><span class="s2">"S2"</span><span class="p">]</span>
 <span class="n">X</span> <span class="o">=</span> <span class="n">StandardScaler</span><span class="p">()</span><span class="o">.</span><span class="n">fit_transform</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">log1p</span><span class="p">(</span><span class="n">d</span><span class="p">[[</span><span class="s2">"R"</span><span class="p">,</span> <span class="s2">"F"</span><span class="p">,</span> <span class="s2">"M"</span><span class="p">]]))</span>
 <span class="n">ks</span> <span class="o">=</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">9</span><span class="p">)</span>
 <span class="n">inertia</span><span class="p">,</span> <span class="n">sil</span> <span class="o">=</span> <span class="p">[],</span> <span class="p">[]</span>
@@ -10175,7 +10475,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[24]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[26]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -10255,10 +10555,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [27]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">kmeans_labels</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">k</span><span class="p">):</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 세 기준일에서 K-means와 규칙 세그먼트의 ARI를 비교한다</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">kmeans_labels</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">k</span><span class="p">):</span>
     <span class="n">X</span> <span class="o">=</span> <span class="n">StandardScaler</span><span class="p">()</span><span class="o">.</span><span class="n">fit_transform</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">log1p</span><span class="p">(</span><span class="n">d</span><span class="p">[[</span><span class="s2">"R"</span><span class="p">,</span> <span class="s2">"F"</span><span class="p">,</span> <span class="s2">"M"</span><span class="p">]]))</span>
     <span class="k">return</span> <span class="n">KMeans</span><span class="p">(</span><span class="n">n_clusters</span><span class="o">=</span><span class="n">k</span><span class="p">,</span> <span class="n">n_init</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="n">ru</span><span class="o">.</span><span class="n">SEED</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">X</span><span class="p">)</span><span class="o">.</span><span class="n">labels_</span>
 
@@ -10274,7 +10575,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[25]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[27]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -10322,10 +10623,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [26]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [28]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">prof</span> <span class="o">=</span> <span class="n">seg</span><span class="p">[</span><span class="s2">"S2"</span><span class="p">]</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">cluster</span><span class="o">=</span><span class="n">kmeans_labels</span><span class="p">(</span><span class="n">seg</span><span class="p">[</span><span class="s2">"S2"</span><span class="p">],</span> <span class="mi">5</span><span class="p">))</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 군집별 R·F·M 중앙값과 재주문율, 규칙 세그먼트와의 교차표</span>
+<span class="n">prof</span> <span class="o">=</span> <span class="n">seg</span><span class="p">[</span><span class="s2">"S2"</span><span class="p">]</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">cluster</span><span class="o">=</span><span class="n">kmeans_labels</span><span class="p">(</span><span class="n">seg</span><span class="p">[</span><span class="s2">"S2"</span><span class="p">],</span> <span class="mi">5</span><span class="p">))</span>
 <span class="n">display</span><span class="p">(</span><span class="n">prof</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"cluster"</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">customers</span><span class="o">=</span><span class="p">(</span><span class="s2">"repurchase"</span><span class="p">,</span> <span class="s2">"size"</span><span class="p">),</span> <span class="n">R_median</span><span class="o">=</span><span class="p">(</span><span class="s2">"R"</span><span class="p">,</span> <span class="s2">"median"</span><span class="p">),</span>
                                     <span class="n">F_median</span><span class="o">=</span><span class="p">(</span><span class="s2">"F"</span><span class="p">,</span> <span class="s2">"median"</span><span class="p">),</span> <span class="n">M_median</span><span class="o">=</span><span class="p">(</span><span class="s2">"M"</span><span class="p">,</span> <span class="s2">"median"</span><span class="p">),</span>
                                     <span class="n">repurchase_rate</span><span class="o">=</span><span class="p">(</span><span class="s2">"repurchase"</span><span class="p">,</span> <span class="s2">"mean"</span><span class="p">))</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
@@ -10422,7 +10724,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[26]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[28]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -10534,10 +10836,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [27]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [29]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 규칙 기반 점수(R+F+M)를 팀 공통 형식으로 바꿔 평가한다</span>
+<span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
 <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">seg</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
     <span class="n">sf</span> <span class="o">=</span> <span class="n">ru</span><span class="o">.</span><span class="n">to_score_frame</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">d</span><span class="p">[</span><span class="s2">"rfm_sum"</span><span class="p">],</span> <span class="n">ru</span><span class="o">.</span><span class="n">SNAPSHOTS</span><span class="p">[</span><span class="n">name</span><span class="p">],</span> <span class="s2">"rule_rfm"</span><span class="p">)</span>
     <span class="n">ru</span><span class="o">.</span><span class="n">validate_score_frame</span><span class="p">(</span><span class="n">sf</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
@@ -10553,7 +10856,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[27]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[29]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -10628,7 +10931,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="ch7"></a></p>
-<h2 id="7.-%EB%B0%A9%EB%B2%95-%E2%91%A1:-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D%EC%9C%BC%EB%A1%9C-%EC%9E%AC%EC%A3%BC%EB%AC%B8-%EA%B1%B0%EB%9E%98%EC%B2%98-%EC%B0%BE%EA%B8%B0-(%EB%8B%B4%EB%8B%B9:-C)">7. 방법 ②: 머신러닝으로 재주문 거래처 찾기 (담당: C)<a class="anchor-link" href="#7.-%EB%B0%A9%EB%B2%95-%E2%91%A1:-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D%EC%9C%BC%EB%A1%9C-%EC%9E%AC%EC%A3%BC%EB%AC%B8-%EA%B1%B0%EB%9E%98%EC%B2%98-%EC%B0%BE%EA%B8%B0-(%EB%8B%B4%EB%8B%B9:-C)">¶</a></h2><p>앞에서는 사람이 직접 정한 규칙으로 거래처를 분류하고 순위를 매겼다. 이번에는 머신러닝으로 과거 주문 기록에서 재주문과 관련된 패턴을 학습한다. R·F·M에 평균 주문액과 첫 주문 후 경과 일수를 더한 다섯 가지 값을 사용한다. 학습용 기준일(3월)부터 90일 안에 각 거래처가 실제로 다시 주문했는지를 정답으로 삼는다.</p>
+<h2 id="7.-%EB%B0%A9%EB%B2%95-%E2%91%A1:-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D%EC%9C%BC%EB%A1%9C-%EC%9E%AC%EC%A3%BC%EB%AC%B8-%EA%B1%B0%EB%9E%98%EC%B2%98-%EC%B0%BE%EA%B8%B0">7. 방법 ②: 머신러닝으로 재주문 거래처 찾기<a class="anchor-link" href="#7.-%EB%B0%A9%EB%B2%95-%E2%91%A1:-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D%EC%9C%BC%EB%A1%9C-%EC%9E%AC%EC%A3%BC%EB%AC%B8-%EA%B1%B0%EB%9E%98%EC%B2%98-%EC%B0%BE%EA%B8%B0">¶</a></h2><p>앞에서는 사람이 직접 정한 규칙으로 거래처를 분류하고 순위를 매겼다. 이번에는 머신러닝으로 과거 주문 기록에서 재주문과 관련된 패턴을 학습한다. R·F·M에 평균 주문액과 첫 주문 후 경과 일수를 더한 다섯 가지 값을 사용한다. 학습용 기준일(3월)부터 90일 안에 각 거래처가 실제로 다시 주문했는지를 정답으로 삼는다.</p>
 <p><em>입문:</em> <a href="https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression">scikit-learn: 로지스틱 회귀</a> · <em>심화:</em> <a href="https://scikit-learn.org/stable/modules/ensemble.html">앙상블 방법(랜덤 포레스트·그래디언트 부스팅)</a>, <a href="https://scikit-learn.org/stable/modules/permutation_importance.html">순열 중요도</a></p>
 <p><strong>가설 H3.</strong> 다섯 가지 정보를 함께 활용하면 최근 주문일만 사용할 때보다 90일 안에 재주문할 거래처를 순위의 앞쪽에 더 잘 배치할 수 있을까?</p>
 <p>비교 기준은 최근 주문일이다. 마지막 주문 이후 지난 일수에 마이너스 부호를 붙이면 최근에 주문한 거래처일수록 높은 점수를 받는다. 예를 들어 어제 주문한 거래처가 한 달 전에 주문한 거래처보다 앞선다.</p>
@@ -10653,10 +10956,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [28]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [30]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">snapshot_data</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 학습(S1)·검증(S2) 데이터를 만들고 데이터 누수를 검사한다</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">snapshot_data</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
     <span class="n">date</span> <span class="o">=</span> <span class="n">ru</span><span class="o">.</span><span class="n">SNAPSHOTS</span><span class="p">[</span><span class="n">name</span><span class="p">]</span>
     <span class="n">data</span> <span class="o">=</span> <span class="n">ru</span><span class="o">.</span><span class="n">make_dataset</span><span class="p">(</span><span class="n">inv</span><span class="p">,</span> <span class="n">date</span><span class="p">)</span>
     <span class="n">ru</span><span class="o">.</span><span class="n">assert_no_leakage</span><span class="p">(</span><span class="n">inv</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">date</span><span class="p">)</span>
@@ -10688,10 +10992,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [29]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [31]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">features</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"R"</span><span class="p">,</span> <span class="s2">"F"</span><span class="p">,</span> <span class="s2">"M"</span><span class="p">,</span> <span class="s2">"avg_order_value"</span><span class="p">,</span> <span class="s2">"T"</span><span class="p">]</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 세 머신러닝 모델의 후보 설정을 S1에서 학습하고 S2에서 고른다</span>
+<span class="n">features</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"R"</span><span class="p">,</span> <span class="s2">"F"</span><span class="p">,</span> <span class="s2">"M"</span><span class="p">,</span> <span class="s2">"avg_order_value"</span><span class="p">,</span> <span class="s2">"T"</span><span class="p">]</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">model_inputs</span><span class="p">(</span><span class="n">data</span><span class="p">):</span>
     <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">log1p</span><span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="n">features</span><span class="p">])</span>
@@ -10850,10 +11155,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [30]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [32]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">permuted</span> <span class="o">=</span> <span class="n">permutation_importance</span><span class="p">(</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 순열 중요도: 특성 하나를 무작위로 섞었을 때 AUC가 얼마나 떨어지는지 본다</span>
+<span class="n">permuted</span> <span class="o">=</span> <span class="n">permutation_importance</span><span class="p">(</span>
     <span class="n">models</span><span class="p">[</span><span class="n">h3_method</span><span class="p">],</span> <span class="n">x_valid</span><span class="p">,</span> <span class="n">validation</span><span class="p">[</span><span class="s2">"repurchase"</span><span class="p">],</span>
     <span class="n">scoring</span><span class="o">=</span><span class="s2">"roc_auc"</span><span class="p">,</span> <span class="n">n_repeats</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="n">ru</span><span class="o">.</span><span class="n">SEED</span>
 <span class="p">)</span>
@@ -10939,7 +11245,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="ch8"></a></p>
-<h2 id="8.-%EB%B0%A9%EB%B2%95-%E2%91%A2:-%EC%A3%BC%EB%AC%B8-%EA%B0%84%EA%B2%A9%EC%9C%BC%EB%A1%9C-%EB%8B%A4%EC%9D%8C-90%EC%9D%BC%EC%9D%98-%EC%A3%BC%EB%AC%B8-%ED%9A%9F%EC%88%98-%EC%98%88%EC%B8%A1%ED%95%98%EA%B8%B0-(%EB%8F%84%EC%A0%84,-%EB%8B%B4%EB%8B%B9:-C)">8. 방법 ③: 주문 간격으로 다음 90일의 주문 횟수 예측하기 (도전, 담당: C)<a class="anchor-link" href="#8.-%EB%B0%A9%EB%B2%95-%E2%91%A2:-%EC%A3%BC%EB%AC%B8-%EA%B0%84%EA%B2%A9%EC%9C%BC%EB%A1%9C-%EB%8B%A4%EC%9D%8C-90%EC%9D%BC%EC%9D%98-%EC%A3%BC%EB%AC%B8-%ED%9A%9F%EC%88%98-%EC%98%88%EC%B8%A1%ED%95%98%EA%B8%B0-(%EB%8F%84%EC%A0%84,-%EB%8B%B4%EB%8B%B9:-C)">¶</a></h2><p>마지막 주문이 한 달 전인 두 거래처를 생각해 보자. 한 곳은 평소 매주 주문했고, 다른 한 곳은 두세 달에 한 번씩 주문했다. 두 곳이 한 달 동안 주문하지 않았다는 사실을 같은 의미로 해석해도 될까?</p>
+<h2 id="8.-%EB%B0%A9%EB%B2%95-%E2%91%A2:-%EC%A3%BC%EB%AC%B8-%EA%B0%84%EA%B2%A9%EC%9C%BC%EB%A1%9C-%EB%8B%A4%EC%9D%8C-90%EC%9D%BC%EC%9D%98-%EC%A3%BC%EB%AC%B8-%ED%9A%9F%EC%88%98-%EC%98%88%EC%B8%A1%ED%95%98%EA%B8%B0">8. 방법 ③: 주문 간격으로 다음 90일의 주문 횟수 예측하기<a class="anchor-link" href="#8.-%EB%B0%A9%EB%B2%95-%E2%91%A2:-%EC%A3%BC%EB%AC%B8-%EA%B0%84%EA%B2%A9%EC%9C%BC%EB%A1%9C-%EB%8B%A4%EC%9D%8C-90%EC%9D%BC%EC%9D%98-%EC%A3%BC%EB%AC%B8-%ED%9A%9F%EC%88%98-%EC%98%88%EC%B8%A1%ED%95%98%EA%B8%B0">¶</a></h2><p>마지막 주문이 한 달 전인 두 거래처를 생각해 보자. 한 곳은 평소 매주 주문했고, 다른 한 곳은 두세 달에 한 번씩 주문했다. 두 곳이 한 달 동안 주문하지 않았다는 사실을 같은 의미로 해석해도 될까?</p>
 <p>세 번째 방법인 BG/NBD는 거래처별 주문 간격과 반복 주문 횟수에 주목한다. 그런데 거래처 중에는 재고 보충 일정에 맞춰 주문하는 곳도 있어, 실제 주문은 모델이 가정하는 방식과 다를 수 있다. <strong>실제 주문 패턴이 모델의 가정과 다를 때도 재주문할 거래처를 잘 찾아낼 수 있을까?</strong></p>
 <p><em>입문:</em> <a href="https://lifetimes.readthedocs.io/en/latest/Quickstart.html">Lifetimes 빠른 시작</a> · <em>심화:</em> <a href="https://www.brucehardie.com/papers/018/">Fader, Hardie &amp; Lee (2005), BG/NBD 원논문</a></p>
 <p>BG/NBD는 각 거래처가 거래를 이어 가는 동안 일정한 평균 빈도로 무작위하게 주문하고(포아송 과정), 주문할 때마다 일정한 확률로 거래를 중단할 수 있다고 가정한다. 평균 주문 빈도와 거래를 중단할 확률은 거래처마다 다를 수 있다.</p>
@@ -10955,10 +11261,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [31]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [33]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">past</span> <span class="o">=</span> <span class="n">inv</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">inv</span><span class="p">[</span><span class="s2">"invoice_date"</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">Timestamp</span><span class="p">(</span><span class="n">ru</span><span class="o">.</span><span class="n">SNAPSHOTS</span><span class="p">[</span><span class="s2">"S1"</span><span class="p">])]</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 거래처별 주문 간격의 변동계수(CV)를 지수분포 참고값과 비교한다</span>
+<span class="n">past</span> <span class="o">=</span> <span class="n">inv</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">inv</span><span class="p">[</span><span class="s2">"invoice_date"</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">Timestamp</span><span class="p">(</span><span class="n">ru</span><span class="o">.</span><span class="n">SNAPSHOTS</span><span class="p">[</span><span class="s2">"S1"</span><span class="p">])]</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span>
     <span class="p">[</span><span class="s2">"customer_id"</span><span class="p">,</span> <span class="s2">"invoice_date"</span><span class="p">,</span> <span class="s2">"invoice"</span><span class="p">]</span>
 <span class="p">)</span>
 <span class="n">gap_days</span> <span class="o">=</span> <span class="n">past</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"customer_id"</span><span class="p">)[</span><span class="s2">"invoice_date"</span><span class="p">]</span><span class="o">.</span><span class="n">diff</span><span class="p">()</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">total_seconds</span><span class="p">()</span> <span class="o">/</span> <span class="mi">86400</span>
@@ -11077,10 +11384,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [32]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [34]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">bg</span> <span class="o">=</span> <span class="n">BetaGeoFitter</span><span class="p">(</span><span class="n">penalizer_coef</span><span class="o">=</span><span class="mf">0.001</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># BG/NBD(주문 횟수)와 Gamma-Gamma(주문 금액) 모형을 S1에서 추정한다</span>
+<span class="n">bg</span> <span class="o">=</span> <span class="n">BetaGeoFitter</span><span class="p">(</span><span class="n">penalizer_coef</span><span class="o">=</span><span class="mf">0.001</span><span class="p">)</span>
 <span class="n">bg</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">train</span><span class="p">[</span><span class="s2">"frequency_bgnbd"</span><span class="p">],</span> <span class="n">train</span><span class="p">[</span><span class="s2">"recency_bgnbd"</span><span class="p">],</span> <span class="n">train</span><span class="p">[</span><span class="s2">"T"</span><span class="p">])</span>
 
 <span class="n">repeaters</span> <span class="o">=</span> <span class="n">train</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="n">train</span><span class="p">[</span><span class="s2">"frequency_bgnbd"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">train</span><span class="p">[</span><span class="s2">"repeat_avg_amount"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)]</span>
@@ -11120,7 +11428,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="ch9"></a></p>
-<h2 id="9.-%EC%B5%9C%EC%A2%85-%EC%8B%9C%ED%97%98(S3)%EA%B3%BC-%EA%B0%80%EC%84%A4-H3-(%EB%8B%B4%EB%8B%B9:-C)">9. 최종 시험(S3)과 가설 H3 (담당: C)<a class="anchor-link" href="#9.-%EC%B5%9C%EC%A2%85-%EC%8B%9C%ED%97%98(S3)%EA%B3%BC-%EA%B0%80%EC%84%A4-H3-(%EB%8B%B4%EB%8B%B9:-C)">¶</a></h2><p>이제 6월 자료로 선택한 모델에 9월 기준일 이전의 거래 이력을 입력한다. 모든 방법을 같은 거래처에 적용하고, 예측 결과를 실제 재주문 여부와 비교한다. H3에서는 S2에서 선택한 대표 머신러닝 모델과 최근 주문일 기준선의 차이를 검정한다.</p>
+<h2 id="9.-%EC%B5%9C%EC%A2%85-%EC%8B%9C%ED%97%98(S3)%EA%B3%BC-%EA%B0%80%EC%84%A4-H3">9. 최종 시험(S3)과 가설 H3<a class="anchor-link" href="#9.-%EC%B5%9C%EC%A2%85-%EC%8B%9C%ED%97%98(S3)%EA%B3%BC-%EA%B0%80%EC%84%A4-H3">¶</a></h2><p>이제 6월 자료로 선택한 모델에 9월 기준일 이전의 거래 이력을 입력한다. 모든 방법을 같은 거래처에 적용하고, 예측 결과를 실제 재주문 여부와 비교한다. H3에서는 S2에서 선택한 대표 머신러닝 모델과 최근 주문일 기준선의 차이를 검정한다.</p>
 <p>평가 지표는 어떤 질문에 답하는지에 따라 구분하면 이해하기 쉽다.</p>
 <ul>
 <li><strong>AUC</strong>는 재주문한 거래처와 재주문하지 않은 거래처를 한 곳씩 뽑았을 때 재주문한 곳이 더 높은 점수를 받을 가능성을 나타낸다.</li>
@@ -11136,10 +11444,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [33]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [35]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">test</span> <span class="o">=</span> <span class="n">snapshot_data</span><span class="p">(</span><span class="s2">"S3"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 설정을 고정한 모든 방법을 S2·S3의 같은 거래처에 적용해 평가한다</span>
+<span class="n">test</span> <span class="o">=</span> <span class="n">snapshot_data</span><span class="p">(</span><span class="s2">"S3"</span><span class="p">)</span>
 <span class="n">evaluation_data</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"S2"</span><span class="p">:</span> <span class="n">validation</span><span class="p">,</span> <span class="s2">"S3"</span><span class="p">:</span> <span class="n">test</span><span class="p">}</span>
 <span class="n">scores</span> <span class="o">=</span> <span class="p">{}</span>
 <span class="n">metric_rows</span> <span class="o">=</span> <span class="p">[]</span>
@@ -11332,10 +11641,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [34]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [36]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">y_test</span> <span class="o">=</span> <span class="n">test</span><span class="p">[</span><span class="s2">"repurchase"</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># H3: 재주문·비재주문 거래처를 각각 복원추출해 기준선과의 성능 차이 구간을 구한다</span>
+<span class="n">y_test</span> <span class="o">=</span> <span class="n">test</span><span class="p">[</span><span class="s2">"repurchase"</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
 <span class="n">h3_score</span> <span class="o">=</span> <span class="n">scores</span><span class="p">[</span><span class="s2">"S3"</span><span class="p">][</span><span class="n">h3_method</span><span class="p">]</span>
 <span class="n">recent_score</span> <span class="o">=</span> <span class="n">scores</span><span class="p">[</span><span class="s2">"S3"</span><span class="p">][</span><span class="s2">"recency_only"</span><span class="p">]</span>
 <span class="n">buyers</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">y_test</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span>
@@ -11499,10 +11809,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [35]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [37]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">calibration</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">amount_rows</span><span class="p">)</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"split"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 거래처당 예상 주문 건수·매출을 실제 평균과 비교한다</span>
+<span class="n">calibration</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">amount_rows</span><span class="p">)</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"split"</span><span class="p">)</span>
 <span class="n">display</span><span class="p">(</span><span class="n">calibration</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -11590,7 +11901,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="ch10"></a></p>
-<h2 id="10.-%EC%84%B8-%EB%B0%A9%EB%B2%95-%EB%B9%84%EA%B5%90(H4)%EC%99%80-%EC%98%88%EC%82%B0-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98-(%EB%8B%B4%EB%8B%B9:-A)">10. 세 방법 비교(H4)와 예산 시뮬레이션 (담당: A)<a class="anchor-link" href="#10.-%EC%84%B8-%EB%B0%A9%EB%B2%95-%EB%B9%84%EA%B5%90(H4)%EC%99%80-%EC%98%88%EC%82%B0-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98-(%EB%8B%B4%EB%8B%B9:-A)">¶</a></h2><p>6~8장에서 각 방법으로 구한 점수는 <code>(customer_id, snapshot, method, score)</code> 형식으로 저장해 두었다(<code>outputs/scores_*.csv</code>). 이제 이 파일들을 읽어 <strong>같은 거래처, 같은 기준일, 같은 정답</strong>을 기준으로 공통 평가 함수 <code>ru.evaluate_scores</code>를 적용한다. 최종 비교에는 모델 학습이나 설정 선택에 사용하지 않은 S3(테스트)를 쓴다.</p>
+<h2 id="10.-%EC%84%B8-%EB%B0%A9%EB%B2%95-%EB%B9%84%EA%B5%90(H4)%EC%99%80-%EC%98%88%EC%82%B0-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98">10. 세 방법 비교(H4)와 예산 시뮬레이션<a class="anchor-link" href="#10.-%EC%84%B8-%EB%B0%A9%EB%B2%95-%EB%B9%84%EA%B5%90(H4)%EC%99%80-%EC%98%88%EC%82%B0-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98">¶</a></h2><p>6~8장에서 각 방법으로 구한 점수는 <code>(customer_id, snapshot, method, score)</code> 형식으로 저장해 두었다(<code>outputs/scores_*.csv</code>). 이제 이 파일들을 읽어 <strong>같은 거래처, 같은 기준일, 같은 정답</strong>을 기준으로 공통 평가 함수 <code>ru.evaluate_scores</code>를 적용한다. 최종 비교에는 모델 학습이나 설정 선택에 사용하지 않은 S3(테스트)를 쓴다.</p>
 <p>앞서 살펴본 지표를 영업팀의 질문과 연결해 보자.</p>
 <ul>
 <li><strong>AUC</strong>로는 실제 재주문한 거래처를 얼마나 높은 순위에 배치했는지 살펴본다. 점수를 무작위로 매기면 기댓값은 0.5다.</li>
@@ -11601,12 +11912,130 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 </div>
 </div>
 </div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=36cc2216">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h4 id="%EB%AA%A8%EB%93%A0-%EB%B0%A9%EB%B2%95%EC%97%90-%EB%98%91%EA%B0%99%EC%9D%B4-%EC%A0%81%EC%9A%A9%ED%95%98%EB%8A%94-%ED%8F%89%EA%B0%80-%EC%BD%94%EB%93%9C">모든 방법에 똑같이 적용하는 평가 코드<a class="anchor-link" href="#%EB%AA%A8%EB%93%A0-%EB%B0%A9%EB%B2%95%EC%97%90-%EB%98%91%EA%B0%99%EC%9D%B4-%EC%A0%81%EC%9A%A9%ED%95%98%EB%8A%94-%ED%8F%89%EA%B0%80-%EC%BD%94%EB%93%9C">¶</a></h4><p><code>evaluate_scores</code>는 AUC, PR-AUC와 상위 10% 지표를 한 번에 계산한다. 동점인 거래처의 순서는 <code>rank_order</code>가 고정된 시드로 정하고, <code>bootstrap_metric</code>은 거래처를 다시 뽑아 지표가 얼마나 흔들리는지 구한다.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=626dbb98">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [38]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 공통 평가 함수</span>
+<span class="n">show_source</span><span class="p">(</span><span class="n">ru</span><span class="o">.</span><span class="n">rank_order</span><span class="p">,</span> <span class="n">ru</span><span class="o">.</span><span class="n">lift_at_k</span><span class="p">,</span> <span class="n">ru</span><span class="o">.</span><span class="n">evaluate_scores</span><span class="p">,</span> <span class="n">ru</span><span class="o">.</span><span class="n">bootstrap_metric</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">rank_order</span><span class="p">(</span><span class="n">score</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">SEED</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Row positions sorted from the highest score down, ties broken at random</span>
+<span class="sd">    with a fixed seed (so many equal rule-based scores are not ranked by row order)."""</span>
+    <span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">order</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">permutation</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">score</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">order</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">argsort</span><span class="p">(</span><span class="o">-</span><span class="n">score</span><span class="p">[</span><span class="n">order</span><span class="p">],</span> <span class="n">kind</span><span class="o">=</span><span class="s2">"stable"</span><span class="p">)]</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">lift_at_k</span><span class="p">(</span><span class="n">y_true</span><span class="p">,</span> <span class="n">score</span><span class="p">,</span> <span class="n">k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.10</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">SEED</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Targeting efficiency of a score when only the top k share is contacted.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">      capture   share of all repurchasers found inside the top-k group</span>
+<span class="sd">      precision repurchase rate inside the top-k group</span>
+<span class="sd">      lift      precision / overall repurchase rate (1.0 = no better than random)</span>
+<span class="sd">    Ties (common for rule-based scores) are broken at random with a fixed seed so</span>
+<span class="sd">    that a score with many equal values is not judged by row order.</span>
+<span class="sd">    """</span>
+    <span class="n">y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">y_true</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">score</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">y</span><span class="p">)</span>
+    <span class="n">n_top</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="nb">round</span><span class="p">(</span><span class="n">n</span> <span class="o">*</span> <span class="n">k</span><span class="p">)))</span>
+    <span class="n">top</span> <span class="o">=</span> <span class="n">y</span><span class="p">[</span><span class="n">rank_order</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">seed</span><span class="p">)[:</span><span class="n">n_top</span><span class="p">]]</span>
+    <span class="n">base</span> <span class="o">=</span> <span class="n">y</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+    <span class="n">precision</span> <span class="o">=</span> <span class="n">top</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+    <span class="k">return</span> <span class="p">{</span>
+        <span class="s2">"capture"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">top</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="n">y</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span> <span class="k">if</span> <span class="n">y</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="nb">float</span><span class="p">(</span><span class="s2">"nan"</span><span class="p">),</span>
+        <span class="s2">"precision"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">precision</span><span class="p">),</span>
+        <span class="s2">"lift"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">precision</span> <span class="o">/</span> <span class="n">base</span><span class="p">)</span> <span class="k">if</span> <span class="n">base</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="nb">float</span><span class="p">(</span><span class="s2">"nan"</span><span class="p">),</span>
+    <span class="p">}</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">evaluate_scores</span><span class="p">(</span><span class="n">y_true</span><span class="p">,</span> <span class="n">score</span><span class="p">,</span> <span class="n">k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.10</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""One shared report card: AUC, PR-AUC, lift@k, capture@k, precision@k.</span>
+
+<span class="sd">    Every method (rules, ML, BG/NBD) is judged with this same function so the</span>
+<span class="sd">    numbers in the final comparison table are comparable. Needs scikit-learn.</span>
+<span class="sd">    """</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">average_precision_score</span><span class="p">,</span> <span class="n">roc_auc_score</span>
+
+    <span class="n">y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">y_true</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">score</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="p">{</span>
+        <span class="s2">"auc"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">roc_auc_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">s</span><span class="p">)),</span>
+        <span class="s2">"pr_auc"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">average_precision_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">s</span><span class="p">)),</span>
+        <span class="s2">"base_rate"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">y</span><span class="o">.</span><span class="n">mean</span><span class="p">()),</span>
+    <span class="p">}</span>
+    <span class="n">out</span><span class="o">.</span><span class="n">update</span><span class="p">({</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">@</span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">k</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">100</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">:</span> <span class="n">value</span> <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">lift_at_k</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">s</span><span class="p">,</span> <span class="n">k</span><span class="p">)</span><span class="o">.</span><span class="n">items</span><span class="p">()})</span>
+    <span class="k">return</span> <span class="n">out</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">bootstrap_metric</span><span class="p">(</span>
+    <span class="n">y_true</span><span class="p">,</span> <span class="n">scores</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">],</span> <span class="n">metric</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"lift@10"</span><span class="p">,</span>
+    <span class="n">n_boot</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1000</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">SEED</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Paired, stratified bootstrap of one metric for several scores (H4).</span>
+
+<span class="sd">    Every replicate resamples repurchasers and non-repurchasers separately (so the</span>
+<span class="sd">    base rate stays fixed) and scores ALL methods on the same resampled customers,</span>
+<span class="sd">    which makes method-to-method differences paired. Returns one row per replicate</span>
+<span class="sd">    and one column per method; take percentiles of a column (or of the difference</span>
+<span class="sd">    of two columns) for a confidence interval.</span>
+<span class="sd">    metric: "lift@10", "capture@10", "auc" or "pr_auc".</span>
+<span class="sd">    """</span>
+    <span class="n">y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">y_true</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="p">{</span><span class="n">name</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span> <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">scores</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
+    <span class="n">pos</span><span class="p">,</span> <span class="n">neg</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">y</span> <span class="o">==</span> <span class="mi">1</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">y</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">metric</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"auc"</span><span class="p">,</span> <span class="s2">"pr_auc"</span><span class="p">):</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">average_precision_score</span><span class="p">,</span> <span class="n">roc_auc_score</span>
+        <span class="n">fn</span> <span class="o">=</span> <span class="n">roc_auc_score</span> <span class="k">if</span> <span class="n">metric</span> <span class="o">==</span> <span class="s2">"auc"</span> <span class="k">else</span> <span class="n">average_precision_score</span>
+        <span class="n">compute</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">yy</span><span class="p">,</span> <span class="n">ss</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">fn</span><span class="p">(</span><span class="n">yy</span><span class="p">,</span> <span class="n">ss</span><span class="p">))</span>  <span class="c1"># noqa: E731</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">name</span><span class="p">,</span> <span class="n">k</span> <span class="o">=</span> <span class="n">metric</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">"@"</span><span class="p">)</span>
+        <span class="n">compute</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">yy</span><span class="p">,</span> <span class="n">ss</span><span class="p">:</span> <span class="n">lift_at_k</span><span class="p">(</span><span class="n">yy</span><span class="p">,</span> <span class="n">ss</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">k</span><span class="p">)</span> <span class="o">/</span> <span class="mi">100</span><span class="p">)[</span><span class="n">name</span><span class="p">]</span>  <span class="c1"># noqa: E731</span>
+    <span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n_boot</span><span class="p">):</span>
+        <span class="n">idx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">([</span><span class="n">rng</span><span class="o">.</span><span class="n">choice</span><span class="p">(</span><span class="n">pos</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">pos</span><span class="p">)),</span> <span class="n">rng</span><span class="o">.</span><span class="n">choice</span><span class="p">(</span><span class="n">neg</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">neg</span><span class="p">))])</span>
+        <span class="n">rows</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="n">m</span><span class="p">:</span> <span class="n">compute</span><span class="p">(</span><span class="n">y</span><span class="p">[</span><span class="n">idx</span><span class="p">],</span> <span class="n">v</span><span class="p">[</span><span class="n">idx</span><span class="p">])</span> <span class="k">for</span> <span class="n">m</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">s</span><span class="o">.</span><span class="n">items</span><span class="p">()})</span>
+    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ba7e05da">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [36]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [39]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">scores</span> <span class="o">=</span> <span class="n">ru</span><span class="o">.</span><span class="n">load_score_frames</span><span class="p">()</span>
@@ -11636,7 +12065,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[36]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[39]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -11744,10 +12173,11 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [37]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [40]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">y3</span> <span class="o">=</span> <span class="n">datasets</span><span class="p">[</span><span class="s2">"S3"</span><span class="p">][</span><span class="s2">"repurchase"</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># S3에서 방법별 이득 곡선과 리프트 곡선을 그린다</span>
+<span class="n">y3</span> <span class="o">=</span> <span class="n">datasets</span><span class="p">[</span><span class="s2">"S3"</span><span class="p">][</span><span class="s2">"repurchase"</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
 <span class="n">methods</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">s3</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
 <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="mf">3.8</span><span class="p">))</span>
 <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">methods</span><span class="p">:</span>
@@ -11795,7 +12225,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [38]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [41]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># H4: lift@10이 방법마다 다른가? 같은 고객을 다시 뽑은 쌍체(paired) 부트스트랩</span>
@@ -11898,7 +12328,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[38]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[41]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -12070,7 +12500,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [39]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [42]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 방법들이 같은 거래처를 고르는가? 점수 순위 상관과 상위 10% 명단 겹침</span>
@@ -12136,7 +12566,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [40]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [43]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">d3</span> <span class="o">=</span> <span class="n">datasets</span><span class="p">[</span><span class="s2">"S3"</span><span class="p">]</span>
@@ -12168,7 +12598,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[40]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[43]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -12302,7 +12732,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [41]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [44]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 가정 표: 아래 숫자는 관측값이 아니라 "만약 이렇다면"이다. 실제 효과는 실험(A/B 테스트)으로만 알 수 있다.</span>
@@ -12374,7 +12804,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[41]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[44]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -12472,11 +12902,12 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="ch11"></a></p>
-<h2 id="11.-%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8,-%ED%95%9C%EA%B3%84,-%ED%9B%84%EC%86%8D-%EA%B3%BC%EC%A0%9C-(%EC%A0%84%EC%9B%90,-A%EA%B0%80-%EC%A0%95%EB%A6%AC)">11. 인사이트, 한계, 후속 과제 (전원, A가 정리)<a class="anchor-link" href="#11.-%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8,-%ED%95%9C%EA%B3%84,-%ED%9B%84%EC%86%8D-%EA%B3%BC%EC%A0%9C-(%EC%A0%84%EC%9B%90,-A%EA%B0%80-%EC%A0%95%EB%A6%AC)">¶</a></h2><h3 id="11.1-%EC%B2%98%EC%9D%8C-%EC%A7%88%EB%AC%B8%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%B5">11.1 처음 질문에 대한 답<a class="anchor-link" href="#11.1-%EC%B2%98%EC%9D%8C-%EC%A7%88%EB%AC%B8%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%B5">¶</a></h3><p><strong>RFM은 정말 미래를 예측할 수 있을까?</strong> 이번 데이터에서는 과거 주문 이력이 재주문할 거래처를 찾는 데 도움이 됐다. 9월(S3)에 마지막 주문 시점만 사용한 기준선의 AUC는 0.760으로, 무작위로 순위를 매겼을 때의 기댓값(0.5)보다 높았다. 규칙 기반 RFM, 머신러닝, BG/NBD의 AUC는 0.781~0.795였다. 이 방법들로 고른 영업 명단 상위 10%(522곳) 중 88~92%가 실제로 90일 안에 다시 주문했다. 전체 평균 재주문율은 42.8%, 최근성만 사용한 명단의 재주문율은 76%였다.</p>
+<h2 id="11.-%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8,-%ED%95%9C%EA%B3%84,-%ED%9B%84%EC%86%8D-%EA%B3%BC%EC%A0%9C">11. 인사이트, 한계, 후속 과제<a class="anchor-link" href="#11.-%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8,-%ED%95%9C%EA%B3%84,-%ED%9B%84%EC%86%8D-%EA%B3%BC%EC%A0%9C">¶</a></h2><h3 id="11.1-%EC%B2%98%EC%9D%8C-%EC%A7%88%EB%AC%B8%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%B5">11.1 처음 질문에 대한 답<a class="anchor-link" href="#11.1-%EC%B2%98%EC%9D%8C-%EC%A7%88%EB%AC%B8%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%B5">¶</a></h3><p><strong>RFM은 정말 미래를 예측할 수 있을까?</strong> 이번 데이터에서는 과거 주문 이력이 재주문할 거래처를 찾는 데 도움이 됐다. 9월(S3)에 마지막 주문 시점만 사용한 기준선의 AUC는 0.760으로, 무작위로 순위를 매겼을 때의 기댓값(0.5)보다 높았다. 규칙 기반 RFM, 머신러닝, BG/NBD의 AUC는 0.781~0.795였다. 이 방법들로 고른 영업 명단 상위 10%(522곳) 중 88~92%가 실제로 90일 안에 다시 주문했다. 전체 평균 재주문율은 42.8%, 최근성만 사용한 명단의 재주문율은 76%였다.</p>
 <p><strong>세 방법 중 무엇을 선택하면 좋을까?</strong> 10장의 부트스트랩 검정에서 BG/NBD, 그래디언트 부스팅, 랜덤 포레스트, 규칙 기반 RFM 사이의 성능 차이는 통계적으로 유의하지 않았다. 기준선을 제외한 다섯 방법 중 유의한 차이를 보인 쌍은 BG/NBD와 로지스틱 회귀뿐이었다. 다섯 방법 모두 최근성만 사용한 기준선보다 성능이 높았다. 영업팀에서 거래처를 선정한 이유를 쉽게 설명해야 한다면 규칙 기반 세그먼트로 시작하는 것도 좋은 선택이다.</p>
 <p><strong>실제 주문 패턴이 모델의 가정과 다를 때도 BG/NBD는 유용할까?</strong> 관측한 주문 간격의 변동계수(CV) 중앙값은 0.776으로 지수분포 참고값(0.844)보다 낮았다. 실제 주문 간격이 다소 규칙적이었지만 BG/NBD의 상위 10% 재주문율은 91.6%로 머신러닝과 비슷했다. 다만 주문 건수는 6월에는 실제보다 많게, 9월에는 적게 예측했다. 따라서 재고 물량을 정할 때는 재주문할 거래처의 순위와 별도로 주문 건수의 예측 오차를 확인해야 한다.</p>
 <p><strong>방법이 달라도 같은 거래처를 고를까?</strong> BG/NBD와 규칙 기반 RFM의 성능은 비슷했지만 상위 10% 명단은 67%만 겹쳤다. 연락할 수 있는 거래처 수가 적다면 여러 방법에서 공통으로 선정한 거래처에 먼저 연락하는 방안을 검토할 수 있다.</p>
 <p><strong>상위 거래처의 매출 비중은 얼마나 될까?</strong> 상위 10% 명단에 든 거래처가 이후 90일 동안 기존 거래처 전체 매출의 54~58%를 차지했다. 기준선으로 고른 명단의 매출 비중은 41%였다. 소수의 거래처에 매출이 집중된 만큼, 명단을 평가할 때는 재주문율과 함께 매출 비중도 살펴볼 필요가 있다.</p>
+<p><strong>이 결론은 어디까지 적용될까?</strong> 이번 평가는 도매 거래처가 많은 영국 소매업체의 가을철 90일을 대상으로 했다. 다른 시기에 영업 명단을 활용하려면 재주문 예측의 적중률과 매출 추정 오차를 다시 확인할 필요가 있다.</p>
 </div>
 </div>
 </div>
@@ -12496,7 +12927,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [42]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [45]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">"display.max_colwidth"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>   <span class="c1"># 액션 문장이 잘리지 않게 한다</span>
@@ -12524,7 +12955,7 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[42]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[45]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -12672,18 +13103,6 @@ Lost / Low       0.01   0.05    0.04     0.00        0.89
 <li><strong>다른 데이터</strong>에도 같은 분석을 적용한다. 예를 들어 소비자 쇼핑몰 데이터(Dunnhumby)를 활용해 도매 거래처와 어떤 차이가 나타나는지 살펴본다.</li>
 <li><strong>여러 방법을 결합한 명단</strong>의 효과를 검증한다. 여러 방법이 공통으로 고른 거래처를 우선할 때의 결과를 한 가지 방법만 사용했을 때와 비교한다.</li>
 </ul>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8fdb2fd7">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="11.5-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D%EA%B3%BC-BG/NBD-%EA%B2%B0%EA%B3%BC-%EC%9A%94%EC%95%BD-(C)">11.5 머신러닝과 BG/NBD 결과 요약 (C)<a class="anchor-link" href="#11.5-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D%EA%B3%BC-BG/NBD-%EA%B2%B0%EA%B3%BC-%EC%9A%94%EC%95%BD-(C)">¶</a></h3><p>9월 평가에서는 마지막 주문일에 주문 빈도와 금액 등 과거 이력을 더해 학습한 머신러닝 모델이 재주문할 거래처를 더 잘 구분했다. 상위 10%에 포함된 거래처 중 실제로 재주문한 곳은 그래디언트 부스팅에서 475곳, BG/NBD에서 478곳이었다. H3에서는 그래디언트 부스팅과 최근 주문일 기준선의 차이를 검정했으므로 이 결과만으로 BG/NBD가 더 우수하다고 결론 내리기는 어렵다.</p>
-<p>이번 평가는 도매 거래처가 많은 영국 소매업체의 가을철 90일을 대상으로 했다. 다른 시기에 영업 명단을 활용하려면 재주문 예측의 적중률과 매출 추정 오차를 다시 확인할 필요가 있다.</p>
 </div>
 </div>
 </div>
